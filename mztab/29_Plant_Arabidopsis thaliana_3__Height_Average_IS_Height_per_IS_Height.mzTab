@@ -1,0 +1,517 @@
+MTD	mzTab-version	2.1.0-M
+MTD	mzTab-ID	29_Plant_Arabidopsis_thaliana_3_Height_Average_IS_Height_per_IS_Height
+MTD	mzTab-profile	M+S
+MTD	title	29_Plant_Arabidopsis thaliana_3 (Height*Average(IS Height)/IS Height)
+MTD	description	RIKEN LIPIDOMICS workbook 29_Plant_Arabidopsis thaliana_3.xlsx, quantitative values in the unit 'Height*Average(IS Height)/IS Height'.
+MTD	software[1]	[MS, MS:1003082, MS-DIAL, ]
+MTD	software[2]	[, , RmzTabM, 0.99.4]
+MTD	uri[1]	https://metabography.riken.jp/menta.cgi/lipidomics/download_data_set
+MTD	quantification_method	[MS, MS:1001834, LC-MS label-free quantitation analysis, ]
+MTD	sample[1]	EtOH_neg_timsOFF_1_1_2428
+MTD	sample[1]-custom[1]	[,,public_private, Public]
+MTD	sample[1]-custom[2]	[,,category, Blank]
+MTD	sample[1]-custom[3]	[,,genotype_background, Blank]
+MTD	sample[1]-custom[4]	[,,perturbation, Blank]
+MTD	sample[1]-custom[5]	[,,diet_culture, Blank]
+MTD	sample[1]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[1]-custom[7]	[,,technical_replicate, 1]
+MTD	sample[2]	EtOH_neg_timsOFF_1_1_2429
+MTD	sample[2]-custom[1]	[,,public_private, Public]
+MTD	sample[2]-custom[2]	[,,category, Blank]
+MTD	sample[2]-custom[3]	[,,genotype_background, Blank]
+MTD	sample[2]-custom[4]	[,,perturbation, Blank]
+MTD	sample[2]-custom[5]	[,,diet_culture, Blank]
+MTD	sample[2]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[2]-custom[7]	[,,technical_replicate, 2]
+MTD	sample[3]	EtOH_neg_timsOFF_1_1_2430
+MTD	sample[3]-custom[1]	[,,public_private, Public]
+MTD	sample[3]-custom[2]	[,,category, Blank]
+MTD	sample[3]-custom[3]	[,,genotype_background, Blank]
+MTD	sample[3]-custom[4]	[,,perturbation, Blank]
+MTD	sample[3]-custom[5]	[,,diet_culture, Blank]
+MTD	sample[3]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[3]-custom[7]	[,,technical_replicate, 3]
+MTD	sample[4]	EtOH_neg_timsOFF_1_1_2431
+MTD	sample[4]-custom[1]	[,,public_private, Public]
+MTD	sample[4]-custom[2]	[,,category, Blank]
+MTD	sample[4]-custom[3]	[,,genotype_background, Blank]
+MTD	sample[4]-custom[4]	[,,perturbation, Blank]
+MTD	sample[4]-custom[5]	[,,diet_culture, Blank]
+MTD	sample[4]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[4]-custom[7]	[,,technical_replicate, 4]
+MTD	sample[5]	EtOH_neg_timsOFF_1_1_2438
+MTD	sample[5]-custom[1]	[,,public_private, Public]
+MTD	sample[5]-custom[2]	[,,category, Blank]
+MTD	sample[5]-custom[3]	[,,genotype_background, Blank]
+MTD	sample[5]-custom[4]	[,,perturbation, Blank]
+MTD	sample[5]-custom[5]	[,,diet_culture, Blank]
+MTD	sample[5]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[5]-custom[7]	[,,technical_replicate, 5]
+MTD	sample[6]	Hi01_neg_timsOFF_2_1_2432
+MTD	sample[6]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[6]-tissue[1]	[, , Shoot, ]
+MTD	sample[6]-custom[1]	[,,public_private, Public]
+MTD	sample[6]-custom[2]	[,,category, Plant]
+MTD	sample[6]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[6]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[6]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[6]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[6]-custom[7]	[,,technical_replicate, 1]
+MTD	sample[7]	Hi01_neg_timsOFF_2_1_2439
+MTD	sample[7]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[7]-tissue[1]	[, , Shoot, ]
+MTD	sample[7]-custom[1]	[,,public_private, Public]
+MTD	sample[7]-custom[2]	[,,category, Plant]
+MTD	sample[7]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[7]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[7]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[7]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[7]-custom[7]	[,,technical_replicate, 2]
+MTD	sample[8]	Hi01_neg_timsOFF_2_1_2446
+MTD	sample[8]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[8]-tissue[1]	[, , Shoot, ]
+MTD	sample[8]-custom[1]	[,,public_private, Public]
+MTD	sample[8]-custom[2]	[,,category, Plant]
+MTD	sample[8]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[8]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[8]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[8]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[8]-custom[7]	[,,technical_replicate, 3]
+MTD	sample[9]	Hi05_neg_timsOFF_5_1_2433
+MTD	sample[9]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[9]-tissue[1]	[, , Shoot, ]
+MTD	sample[9]-custom[1]	[,,public_private, Public]
+MTD	sample[9]-custom[2]	[,,category, Plant]
+MTD	sample[9]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[9]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[9]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[9]-custom[6]	[,,biological_replicate, 2]
+MTD	sample[9]-custom[7]	[,,technical_replicate, 1]
+MTD	sample[10]	Hi05_neg_timsOFF_5_1_2440
+MTD	sample[10]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[10]-tissue[1]	[, , Shoot, ]
+MTD	sample[10]-custom[1]	[,,public_private, Public]
+MTD	sample[10]-custom[2]	[,,category, Plant]
+MTD	sample[10]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[10]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[10]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[10]-custom[6]	[,,biological_replicate, 2]
+MTD	sample[10]-custom[7]	[,,technical_replicate, 2]
+MTD	sample[11]	Hi05_neg_timsOFF_5_1_2447
+MTD	sample[11]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[11]-tissue[1]	[, , Shoot, ]
+MTD	sample[11]-custom[1]	[,,public_private, Public]
+MTD	sample[11]-custom[2]	[,,category, Plant]
+MTD	sample[11]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[11]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[11]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[11]-custom[6]	[,,biological_replicate, 2]
+MTD	sample[11]-custom[7]	[,,technical_replicate, 3]
+MTD	sample[12]	Hi09_neg_timsOFF_8_1_2434
+MTD	sample[12]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[12]-tissue[1]	[, , Shoot, ]
+MTD	sample[12]-custom[1]	[,,public_private, Public]
+MTD	sample[12]-custom[2]	[,,category, Plant]
+MTD	sample[12]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[12]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[12]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[12]-custom[6]	[,,biological_replicate, 3]
+MTD	sample[12]-custom[7]	[,,technical_replicate, 1]
+MTD	sample[13]	Hi09_neg_timsOFF_8_1_2441
+MTD	sample[13]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[13]-tissue[1]	[, , Shoot, ]
+MTD	sample[13]-custom[1]	[,,public_private, Public]
+MTD	sample[13]-custom[2]	[,,category, Plant]
+MTD	sample[13]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[13]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[13]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[13]-custom[6]	[,,biological_replicate, 3]
+MTD	sample[13]-custom[7]	[,,technical_replicate, 2]
+MTD	sample[14]	Hi09_neg_timsOFF_8_1_2448
+MTD	sample[14]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[14]-tissue[1]	[, , Shoot, ]
+MTD	sample[14]-custom[1]	[,,public_private, Public]
+MTD	sample[14]-custom[2]	[,,category, Plant]
+MTD	sample[14]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[14]-custom[4]	[,,perturbation, Control(22℃)]
+MTD	sample[14]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[14]-custom[6]	[,,biological_replicate, 3]
+MTD	sample[14]-custom[7]	[,,technical_replicate, 3]
+MTD	sample[15]	Hi16_neg_timsOFF_11_1_2435
+MTD	sample[15]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[15]-tissue[1]	[, , Shoot, ]
+MTD	sample[15]-custom[1]	[,,public_private, Public]
+MTD	sample[15]-custom[2]	[,,category, Plant]
+MTD	sample[15]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[15]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[15]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[15]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[15]-custom[7]	[,,technical_replicate, 1]
+MTD	sample[16]	Hi16_neg_timsOFF_11_1_2442
+MTD	sample[16]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[16]-tissue[1]	[, , Shoot, ]
+MTD	sample[16]-custom[1]	[,,public_private, Public]
+MTD	sample[16]-custom[2]	[,,category, Plant]
+MTD	sample[16]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[16]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[16]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[16]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[16]-custom[7]	[,,technical_replicate, 2]
+MTD	sample[17]	Hi16_neg_timsOFF_11_1_2449
+MTD	sample[17]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[17]-tissue[1]	[, , Shoot, ]
+MTD	sample[17]-custom[1]	[,,public_private, Public]
+MTD	sample[17]-custom[2]	[,,category, Plant]
+MTD	sample[17]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[17]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[17]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[17]-custom[6]	[,,biological_replicate, 1]
+MTD	sample[17]-custom[7]	[,,technical_replicate, 3]
+MTD	sample[18]	Hi20_neg_timsOFF_14_1_2436
+MTD	sample[18]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[18]-tissue[1]	[, , Shoot, ]
+MTD	sample[18]-custom[1]	[,,public_private, Public]
+MTD	sample[18]-custom[2]	[,,category, Plant]
+MTD	sample[18]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[18]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[18]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[18]-custom[6]	[,,biological_replicate, 2]
+MTD	sample[18]-custom[7]	[,,technical_replicate, 1]
+MTD	sample[19]	Hi20_neg_timsOFF_14_1_2443
+MTD	sample[19]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[19]-tissue[1]	[, , Shoot, ]
+MTD	sample[19]-custom[1]	[,,public_private, Public]
+MTD	sample[19]-custom[2]	[,,category, Plant]
+MTD	sample[19]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[19]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[19]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[19]-custom[6]	[,,biological_replicate, 2]
+MTD	sample[19]-custom[7]	[,,technical_replicate, 2]
+MTD	sample[20]	Hi20_neg_timsOFF_14_1_2450
+MTD	sample[20]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[20]-tissue[1]	[, , Shoot, ]
+MTD	sample[20]-custom[1]	[,,public_private, Public]
+MTD	sample[20]-custom[2]	[,,category, Plant]
+MTD	sample[20]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[20]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[20]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[20]-custom[6]	[,,biological_replicate, 2]
+MTD	sample[20]-custom[7]	[,,technical_replicate, 3]
+MTD	sample[21]	Hi24_neg_timsOFF_17_1_2437
+MTD	sample[21]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[21]-tissue[1]	[, , Shoot, ]
+MTD	sample[21]-custom[1]	[,,public_private, Public]
+MTD	sample[21]-custom[2]	[,,category, Plant]
+MTD	sample[21]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[21]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[21]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[21]-custom[6]	[,,biological_replicate, 3]
+MTD	sample[21]-custom[7]	[,,technical_replicate, 1]
+MTD	sample[22]	Hi24_neg_timsOFF_17_1_2444
+MTD	sample[22]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[22]-tissue[1]	[, , Shoot, ]
+MTD	sample[22]-custom[1]	[,,public_private, Public]
+MTD	sample[22]-custom[2]	[,,category, Plant]
+MTD	sample[22]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[22]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[22]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[22]-custom[6]	[,,biological_replicate, 3]
+MTD	sample[22]-custom[7]	[,,technical_replicate, 2]
+MTD	sample[23]	Hi24_neg_timsOFF_17_1_2451
+MTD	sample[23]-species[1]	[NCBITaxon, NCBITaxon:3702, Arabidopsis thaliana, ]
+MTD	sample[23]-tissue[1]	[, , Shoot, ]
+MTD	sample[23]-custom[1]	[,,public_private, Public]
+MTD	sample[23]-custom[2]	[,,category, Plant]
+MTD	sample[23]-custom[3]	[,,genotype_background, Col-0]
+MTD	sample[23]-custom[4]	[,,perturbation, Heat stress(38℃)]
+MTD	sample[23]-custom[5]	[,,diet_culture, Agar MS medium]
+MTD	sample[23]-custom[6]	[,,biological_replicate, 3]
+MTD	sample[23]-custom[7]	[,,technical_replicate, 3]
+MTD	ms_run[1]-location	file:///EtOH_neg_timsOFF_1_1_2428
+MTD	ms_run[1]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[1]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[2]-location	file:///EtOH_neg_timsOFF_1_1_2429
+MTD	ms_run[2]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[2]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[3]-location	file:///EtOH_neg_timsOFF_1_1_2430
+MTD	ms_run[3]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[3]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[4]-location	file:///EtOH_neg_timsOFF_1_1_2431
+MTD	ms_run[4]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[4]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[5]-location	file:///EtOH_neg_timsOFF_1_1_2438
+MTD	ms_run[5]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[5]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[6]-location	file:///Hi01_neg_timsOFF_2_1_2432
+MTD	ms_run[6]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[6]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[7]-location	file:///Hi01_neg_timsOFF_2_1_2439
+MTD	ms_run[7]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[7]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[8]-location	file:///Hi01_neg_timsOFF_2_1_2446
+MTD	ms_run[8]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[8]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[9]-location	file:///Hi05_neg_timsOFF_5_1_2433
+MTD	ms_run[9]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[9]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[10]-location	file:///Hi05_neg_timsOFF_5_1_2440
+MTD	ms_run[10]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[10]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[11]-location	file:///Hi05_neg_timsOFF_5_1_2447
+MTD	ms_run[11]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[11]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[12]-location	file:///Hi09_neg_timsOFF_8_1_2434
+MTD	ms_run[12]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[12]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[13]-location	file:///Hi09_neg_timsOFF_8_1_2441
+MTD	ms_run[13]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[13]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[14]-location	file:///Hi09_neg_timsOFF_8_1_2448
+MTD	ms_run[14]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[14]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[15]-location	file:///Hi16_neg_timsOFF_11_1_2435
+MTD	ms_run[15]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[15]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[16]-location	file:///Hi16_neg_timsOFF_11_1_2442
+MTD	ms_run[16]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[16]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[17]-location	file:///Hi16_neg_timsOFF_11_1_2449
+MTD	ms_run[17]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[17]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[18]-location	file:///Hi20_neg_timsOFF_14_1_2436
+MTD	ms_run[18]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[18]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[19]-location	file:///Hi20_neg_timsOFF_14_1_2443
+MTD	ms_run[19]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[19]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[20]-location	file:///Hi20_neg_timsOFF_14_1_2450
+MTD	ms_run[20]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[20]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[21]-location	file:///Hi24_neg_timsOFF_17_1_2437
+MTD	ms_run[21]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[21]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[22]-location	file:///Hi24_neg_timsOFF_17_1_2444
+MTD	ms_run[22]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[22]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	ms_run[23]-location	file:///Hi24_neg_timsOFF_17_1_2451
+MTD	ms_run[23]-scan_polarity[1]	[MS, MS:1000130, positive scan, ]
+MTD	ms_run[23]-scan_polarity[2]	[MS, MS:1000129, negative scan, ]
+MTD	assay[1]	EtOH_neg_timsOFF_1_1_2428
+MTD	assay[1]-sample_ref	sample[1]
+MTD	assay[1]-ms_run_ref	ms_run[1]
+MTD	assay[2]	EtOH_neg_timsOFF_1_1_2429
+MTD	assay[2]-sample_ref	sample[2]
+MTD	assay[2]-ms_run_ref	ms_run[2]
+MTD	assay[3]	EtOH_neg_timsOFF_1_1_2430
+MTD	assay[3]-sample_ref	sample[3]
+MTD	assay[3]-ms_run_ref	ms_run[3]
+MTD	assay[4]	EtOH_neg_timsOFF_1_1_2431
+MTD	assay[4]-sample_ref	sample[4]
+MTD	assay[4]-ms_run_ref	ms_run[4]
+MTD	assay[5]	EtOH_neg_timsOFF_1_1_2438
+MTD	assay[5]-sample_ref	sample[5]
+MTD	assay[5]-ms_run_ref	ms_run[5]
+MTD	assay[6]	Hi01_neg_timsOFF_2_1_2432
+MTD	assay[6]-sample_ref	sample[6]
+MTD	assay[6]-ms_run_ref	ms_run[6]
+MTD	assay[7]	Hi01_neg_timsOFF_2_1_2439
+MTD	assay[7]-sample_ref	sample[7]
+MTD	assay[7]-ms_run_ref	ms_run[7]
+MTD	assay[8]	Hi01_neg_timsOFF_2_1_2446
+MTD	assay[8]-sample_ref	sample[8]
+MTD	assay[8]-ms_run_ref	ms_run[8]
+MTD	assay[9]	Hi05_neg_timsOFF_5_1_2433
+MTD	assay[9]-sample_ref	sample[9]
+MTD	assay[9]-ms_run_ref	ms_run[9]
+MTD	assay[10]	Hi05_neg_timsOFF_5_1_2440
+MTD	assay[10]-sample_ref	sample[10]
+MTD	assay[10]-ms_run_ref	ms_run[10]
+MTD	assay[11]	Hi05_neg_timsOFF_5_1_2447
+MTD	assay[11]-sample_ref	sample[11]
+MTD	assay[11]-ms_run_ref	ms_run[11]
+MTD	assay[12]	Hi09_neg_timsOFF_8_1_2434
+MTD	assay[12]-sample_ref	sample[12]
+MTD	assay[12]-ms_run_ref	ms_run[12]
+MTD	assay[13]	Hi09_neg_timsOFF_8_1_2441
+MTD	assay[13]-sample_ref	sample[13]
+MTD	assay[13]-ms_run_ref	ms_run[13]
+MTD	assay[14]	Hi09_neg_timsOFF_8_1_2448
+MTD	assay[14]-sample_ref	sample[14]
+MTD	assay[14]-ms_run_ref	ms_run[14]
+MTD	assay[15]	Hi16_neg_timsOFF_11_1_2435
+MTD	assay[15]-sample_ref	sample[15]
+MTD	assay[15]-ms_run_ref	ms_run[15]
+MTD	assay[16]	Hi16_neg_timsOFF_11_1_2442
+MTD	assay[16]-sample_ref	sample[16]
+MTD	assay[16]-ms_run_ref	ms_run[16]
+MTD	assay[17]	Hi16_neg_timsOFF_11_1_2449
+MTD	assay[17]-sample_ref	sample[17]
+MTD	assay[17]-ms_run_ref	ms_run[17]
+MTD	assay[18]	Hi20_neg_timsOFF_14_1_2436
+MTD	assay[18]-sample_ref	sample[18]
+MTD	assay[18]-ms_run_ref	ms_run[18]
+MTD	assay[19]	Hi20_neg_timsOFF_14_1_2443
+MTD	assay[19]-sample_ref	sample[19]
+MTD	assay[19]-ms_run_ref	ms_run[19]
+MTD	assay[20]	Hi20_neg_timsOFF_14_1_2450
+MTD	assay[20]-sample_ref	sample[20]
+MTD	assay[20]-ms_run_ref	ms_run[20]
+MTD	assay[21]	Hi24_neg_timsOFF_17_1_2437
+MTD	assay[21]-sample_ref	sample[21]
+MTD	assay[21]-ms_run_ref	ms_run[21]
+MTD	assay[22]	Hi24_neg_timsOFF_17_1_2444
+MTD	assay[22]-sample_ref	sample[22]
+MTD	assay[22]-ms_run_ref	ms_run[22]
+MTD	assay[23]	Hi24_neg_timsOFF_17_1_2451
+MTD	assay[23]-sample_ref	sample[23]
+MTD	assay[23]-ms_run_ref	ms_run[23]
+MTD	study_variable_group[1]	[,,category,]
+MTD	study_variable_group[1]-description	Sample matrix column category
+MTD	study_variable_group[1]-type	[STATO, STATO:0000252, categorical variable, ]
+MTD	study_variable_group[1]-datatype	xsd:string
+MTD	study_variable_group[1]-study_variable_refs	study_variable[1]|study_variable[2]
+MTD	study_variable_group[2]	[,,perturbation,]
+MTD	study_variable_group[2]-description	Sample matrix column perturbation
+MTD	study_variable_group[2]-type	[STATO, STATO:0000252, categorical variable, ]
+MTD	study_variable_group[2]-datatype	xsd:string
+MTD	study_variable_group[2]-study_variable_refs	study_variable[3]|study_variable[4]|study_variable[5]
+MTD	study_variable[1]	Blank
+MTD	study_variable[1]-assay_refs	assay[1]|assay[2]|assay[3]|assay[4]|assay[5]
+MTD	study_variable[1]-average_function	[MS, MS:1002962, mean, ]
+MTD	study_variable[1]-variation_function	[MS, MS:1002963, variation coefficient, ]
+MTD	study_variable[1]-description	Variable category, value Blank
+MTD	study_variable[2]	Plant
+MTD	study_variable[2]-assay_refs	assay[6]|assay[7]|assay[8]|assay[9]|assay[10]|assay[11]|assay[12]|assay[13]|assay[14]|assay[15]|assay[16]|assay[17]|assay[18]|assay[19]|assay[20]|assay[21]|assay[22]|assay[23]
+MTD	study_variable[2]-average_function	[MS, MS:1002962, mean, ]
+MTD	study_variable[2]-variation_function	[MS, MS:1002963, variation coefficient, ]
+MTD	study_variable[2]-description	Variable category, value Plant
+MTD	study_variable[3]	Blank
+MTD	study_variable[3]-assay_refs	assay[1]|assay[2]|assay[3]|assay[4]|assay[5]
+MTD	study_variable[3]-average_function	[MS, MS:1002962, mean, ]
+MTD	study_variable[3]-variation_function	[MS, MS:1002963, variation coefficient, ]
+MTD	study_variable[3]-description	Variable perturbation, value Blank
+MTD	study_variable[4]	Control(22℃)
+MTD	study_variable[4]-assay_refs	assay[6]|assay[7]|assay[8]|assay[9]|assay[10]|assay[11]|assay[12]|assay[13]|assay[14]
+MTD	study_variable[4]-average_function	[MS, MS:1002962, mean, ]
+MTD	study_variable[4]-variation_function	[MS, MS:1002963, variation coefficient, ]
+MTD	study_variable[4]-description	Variable perturbation, value Control(22℃)
+MTD	study_variable[5]	Heat stress(38℃)
+MTD	study_variable[5]-assay_refs	assay[15]|assay[16]|assay[17]|assay[18]|assay[19]|assay[20]|assay[21]|assay[22]|assay[23]
+MTD	study_variable[5]-average_function	[MS, MS:1002962, mean, ]
+MTD	study_variable[5]-variation_function	[MS, MS:1002963, variation coefficient, ]
+MTD	study_variable[5]-description	Variable perturbation, value Heat stress(38℃)
+MTD	cv[1]-label	MS
+MTD	cv[1]-full_name	PSI-MS controlled vocabulary
+MTD	cv[1]-version	4.2.24
+MTD	cv[1]-uri	https://www.ebi.ac.uk/ols4/ontologies/ms
+MTD	cv[2]-label	PRIDE
+MTD	cv[2]-full_name	PRIDE PRoteomics IDEntifications (PRIDE) database controlled vocabulary
+MTD	cv[2]-version	2026-11-27
+MTD	cv[2]-uri	https://www.ebi.ac.uk/ols4/ontologies/pride
+MTD	cv[3]-label	STATO
+MTD	cv[3]-full_name	General purpose STATistics Ontology
+MTD	cv[3]-version	2026-04-20
+MTD	cv[3]-uri	https://www.ebi.ac.uk/ols4/ontologies/stato
+MTD	cv[4]-label	NCBITaxon
+MTD	cv[4]-full_name	NCBI organismal classification
+MTD	cv[4]-version	2026-11-09
+MTD	cv[4]-uri	https://www.ebi.ac.uk/ols4/ontologies/ncbitaxon
+MTD	database[1]	[, , InChIKey, ]
+MTD	database[1]-prefix	inchikey
+MTD	database[1]-version	Unknown
+MTD	database[1]-uri	https://identifiers.org/inchikey
+MTD	database[2]	[MS, MS:1003082, MS-DIAL, ]
+MTD	database[2]-prefix	msdial
+MTD	database[2]-version	Unknown
+MTD	database[2]-uri	https://metabography.riken.jp/menta.cgi/lipidomics/download_data_set
+MTD	small_molecule-quantification_unit	[, , Height*Average(IS Height)/IS Height, ]
+MTD	small_molecule-identification_reliability	[MS, MS:1003032, compound identification confidence code in MS-DIAL, ]
+MTD	id_confidence_measure[1]	[, , MS-DIAL total score, ]
+COM	Created with RmzTabM from csv/29_Plant_Arabidopsis thaliana_3/quant_Height_Average_IS_Height_per_IS_Height.csv, sample_metadata.csv and feature_metadata.csv.
+COM	Source: RIKEN LIPIDOMICS, CC BY-NC 4.0.
+COM	Each assay combines features detected in positive and negative mode. The workbook gives one run name per assay, which is reported as ms_run location.
+
+SMH	SML_ID	SMF_ID_REFS	database_identifier	chemical_formula	smiles	inchi	chemical_name	uri	theoretical_neutral_mass	adduct_ions	reliability	best_id_confidence_measure	best_id_confidence_value	abundance_assay[1]	abundance_assay[2]	abundance_assay[3]	abundance_assay[4]	abundance_assay[5]	abundance_assay[6]	abundance_assay[7]	abundance_assay[8]	abundance_assay[9]	abundance_assay[10]	abundance_assay[11]	abundance_assay[12]	abundance_assay[13]	abundance_assay[14]	abundance_assay[15]	abundance_assay[16]	abundance_assay[17]	abundance_assay[18]	abundance_assay[19]	abundance_assay[20]	abundance_assay[21]	abundance_assay[22]	abundance_assay[23]	abundance_study_variable[1]	abundance_study_variable[2]	abundance_study_variable[3]	abundance_study_variable[4]	abundance_study_variable[5]	abundance_variation_study_variable[1]	abundance_variation_study_variable[2]	abundance_variation_study_variable[3]	abundance_variation_study_variable[4]	abundance_variation_study_variable[5]	opt_global_alignment_id	opt_global_average_rt_min	opt_global_average_mz	opt_global_post_curation_result	opt_global_fill_percent	opt_global_msms_assigned	opt_global_reference_rt	opt_global_reference_mz	opt_global_ontology	opt_global_rt_matched	opt_global_mz_matched	opt_global_msms_matched	opt_global_comment	opt_global_manually_modified	opt_global_rt_similarity	opt_global_dot_product	opt_global_reverse_dot_product	opt_global_fragment_presence_percent	opt_global_sn_average	opt_global_spectrum_reference_file_name	opt_global_lipid_is
+SML	1	null	inchikey:DAPLORBFRRJHHY-UHFFFAOYNA-N	C50H88O7	CCCCCCCCCCCCCCCC(=O)OCC1OC(OC2CCC3(C)C4CCC5(C)C(CCC5C4CC=C3C2)C(C)CCC(C)C(C)C)C(O)C(O)C1O	null	ST 28:1;O;Hex;FA 16:0	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	98.7	null	null	null	null	null	307.669699110124	384.360756947724	282.29755593467	223.748367452172	305.163669633933	357.360164361667	276.18809971328	289.459911616162	297.933021640469	553.480876645543	626.545488784905	761.193435641043	713.361808491513	830.863123305871	1082.50038052698	673.80503720952	955.908726689977	1098.7397065993	null	556.698879461381	null	302.686805156689	810.710953766073	null	0.531391307819567	null	0.153355269360396	0.242449228280285	1991	6.795	818.68433	similar chromatogram in higher mz_1688	0.261	TRUE	5.08	818.68683	AHexCAS	TRUE	TRUE	TRUE	null	FALSE	85	29.4	67.8	100	30.92	Hi24_pos_timsOFF_17_1_2426	PC+
+SML	2	null	inchikey:JCLYMCVRBRHEHI-UHFFFAOYNA-N	C51H90O7	CCCCCCCCCCCCCCCC(=O)OCC1OC(OC2CCC3(C)C4CCC5(C)C(CCC5C4CC=C3C2)C(C)CCC(CC)C(C)C)C(O)C(O)C1O	null	ST 29:1;O;Hex;FA  16:0	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1693.52883941666	1609.33784563723	1496.56375543448	997.346446409148	1531.76309498071	1422.84033778827	1240.40662450734	1278.52355945822	1468.0129990715	2841.29842696835	2818.16018405938	3138.70306074424	3289.89995998399	4197.45297959038	4501.52138838383	3220.17449485966	4402.36278044872	4394.9588263972	null	2530.15864467441	null	1415.36927807817	3644.94801127064	null	0.496234837990128	null	0.15030272455759	0.195623494086211	2023	6.896	832.70221	null	0.783	TRUE	5.34	832.70245	AHexSIS	TRUE	TRUE	TRUE	null	FALSE	87.3	46.5	67.9	100	91	Hi20_pos_timsOFF_14_1_2425	PC+
+SML	3	null	inchikey:LGOFPEZSCRRDEE-AUGURXLVNA-N	C53H90O7	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC1OC(OC2CCC3(C)C4CCC5(C)C(CCC5C4CC=C3C2)C(C)CCC(CC)C(C)C)C(O)C(O)C1O	null	ST 29:1;O;Hex;FA  18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	836.000465220512	660.879287125942	602.299237490751	452.257338467155	659.866896026621	683.604536048044	543.592832297868	617.030532598714	682.474479804329	669.39310212105	699.038355255886	801.448857718214	815.139650062924	1033.42117594026	1060.62284656322	711.301776211061	1021.17157148407	1027.73271875785	null	754.293092177471	null	637.556178342215	871.030006012726	null	0.237986686009202	null	0.165797825472854	0.187389702959417	2116	6.766	856.69995	null	0.696	TRUE	5.26	856.70245	AHexSIS	TRUE	TRUE	TRUE	null	FALSE	88.1	41.3	67.7	100	24.74	Hi24_pos_timsOFF_17_1_2419	PC+
+SML	4	null	inchikey:YEJYLHKQOBOSCP-ZCXUNETKNA-N	C37H70O5	CCCCCCCCCCCCCCCC(=O)OCC(CO)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	DG 16:0_18:1	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	886.232252830328	992.701523339804	956.13795486092	679.576158591436	853.071167385767	817.496734832627	1099.87275044829	1127.89551767677	1186.53558037047	747.633854317016	844.024088197848	816.087193019003	787.632125313894	1027.79456336708	1030.8694003725	764.706222667802	785.073632964258	861.426878813397	null	903.598199964956	null	955.502182259601	851.694217670311	null	0.160095515387181	null	0.171887013352949	0.125551140091225	1275	6.172	612.55591	adduct linked to 1294_[M+ACN+H]+; adduct linked to 1333_[M+H]+	0.696	TRUE	4.96	612.55615	DG	TRUE	TRUE	TRUE	null	FALSE	92.1	39.6	89.9	100	24.24	Hi09_pos_timsOFF_8_1_2416	PC+
+SML	5	null	inchikey:UHPKYXAUVQOHQL-SVNQLWEDNA-N	C37H66O5	CCCCCCCCCCCCCCCC(=O)OCC(CO)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	DG 16:0_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	8119.60966864385	7078.8743725624	7241.12566421465	7015.93950069442	8826.95822327502	8276.80085162722	7549.79201195029	7559.53142217631	8359.4462932378	5671.00563138915	5554.7658933389	5977.3202478223	5945.29301575703	7120.47821135607	7329.84897921907	7390.26637775837	8529.27796595765	8573.15947938365	null	7339.97187835356	null	7780.89755648688	6899.04620022024	null	0.13929736970603	null	0.0820588515584047	0.170048186789	1254	5.576	608.52496	adduct linked to 1196_[M+H]+; adduct linked to 1277_[M+H]+; adduct linked to 1321_[M+Na]+	0.783	TRUE	4.47	608.52484	DG	TRUE	TRUE	TRUE	null	FALSE	93.5	55.7	86.1	100	283.4	Hi24_pos_timsOFF_17_1_2426	PC+
+SML	6	null	inchikey:AJMZUFBKADIAKC-MLWYYCKJNA-N	C39H72O5	CCCCCCCCCCCCCCCCCC(=O)OCC(CO)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	DG 18:0_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1085.36541085496	996.388437075514	1015.11107442261	799.781398552443	1118.6031916127	1076.79500712671	1091.0893833196	1003.58201331497	1142.36527774354	633.170531659954	739.168334909465	750.214684165452	754.623095615058	897.444705421805	893.478487080071	899.921736036998	966.465951583139	992.229224837123	null	936.433219185117	null	1036.56457711367	836.301861256563	null	0.160012492955887	null	0.0989287881791912	0.144661632555325	1354	6.325	638.57166	ion correlated with 1374; adduct linked to 1372_[M+CH3OH+H]+; adduct linked to 1418_[M+H]+	0.696	TRUE	5.21	638.57178	DG	TRUE	TRUE	TRUE	null	FALSE	93.2	37.7	90.7	100	29.53	Hi01_pos_timsOFF_2_1_2421	PC+
+SML	7	null	inchikey:BLZVZPYMHLXLHG-RQOIEFAZNA-N	C39H70O5	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(CO)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	DG 18:1_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2420.99276355168	2477.60603039684	2237.11145353708	1810.21950475932	2103.44957997675	2130.01744404487	2646.72129477885	2691.34199954086	2584.39574585802	1479.32977763115	1462.80248414658	1600.4579928863	1703.63269945659	2162.49476562454	2012.73312466617	1894.15345198696	2301.4750267094	2386.2085124614	null	2116.95242511185	null	2344.65064627159	1889.25420395212	null	0.184795019634832	null	0.125605901416745	0.184745162858282	1343	5.995	636.55792	ion correlated with 2085; similar chromatogram in higher mz_1284; similar chromatogram in higher mz_2267; similar chromatogram in higher mz_2273; similar chromatogram in higher mz_2420; similar chromatogram in higher mz_2478	0.783	TRUE	4.89	636.55615	DG	TRUE	TRUE	TRUE	null	FALSE	93.7	57.7	90.3	100	76.35	Hi09_pos_timsOFF_8_1_2416	PC+
+SML	8	null	inchikey:MQGBAQLIFKSMEM-MAZCIEHSNA-N	C39H68O5	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(CO)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	DG 18:2_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	3603.23376479699	3397.49100745638	3679.53595166902	3028.93401683924	3609.45210544291	3466.11072346567	3560.1914761627	3893.6441402663	3799.51211028121	1718.39874267438	1776.07522853903	2135.97709264017	2182.26363008972	2853.63034336317	3018.22458564071	2547.50572246837	2982.89590617716	3342.9342433778	null	3033.11171063061	null	3559.7894773756	2506.43394388561	null	0.229050920358706	null	0.0705472047335231	0.232110987444689	1336	5.638	634.54041	adduct linked to 1359_[M+H]+	0.783	TRUE	4.64	634.54053	DG	TRUE	TRUE	TRUE	null	FALSE	94.6	45.7	86.6	100	106.67	Hi09_pos_timsOFF_8_1_2423	PC+
+SML	9	null	inchikey:PGXBELQFNRPKBC-DYXXURTGNA-N	C39H66O5	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(CO)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	DG 18:2_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	5225.0029076282	5275.97355580041	5260.20891041281	4170.28872102345	5180.84684583063	5549.92592990178	5268.06841785259	5055.11337809917	5254.53384387419	3777.28964768307	4066.0730997384	4519.5860241187	5065.9691412797	6032.66644720843	6064.45241475504	6523.29632145	7924.63690389472	8310.6204848646	null	5473.5862775231	null	5137.77361226925	5809.39894277696	null	0.216878352673945	null	0.0749697039416942	0.277157480097521	1331	5.357	632.52417	adduct linked to 1347_[M+H]+	0.783	TRUE	4.4	632.52484	DG	TRUE	TRUE	TRUE	null	FALSE	95.2	51.2	92.6	100	194.4	Hi16_pos_timsOFF_11_1_2424	PC+
+SML	10	null	inchikey:RAPBJBKXYYMYAY-YTWBPVBXNA-N	C39H64O5	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(CO)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	DG 18:3_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2623.71390640558	2339.34676530773	2505.87419514611	2313.65333152671	2730.62036854259	2708.0168655586	2258.30128175452	2590.62083907254	2660.6111699986	3491.85579244963	3798.10839689031	4463.47240546567	5242.93421716513	6629.08737996524	6734.78005540473	6949.3956282857	8870.94815340909	9156.16422166083	null	4337.08360966718	null	2525.63985814589	6148.52736118848	null	0.539976022327707	null	0.0712196529855263	0.334874510736401	1326	5.113	630.50848	adduct linked to 1340_[M+H]+	0.783	TRUE	4.15	630.50922	DG	TRUE	TRUE	TRUE	null	FALSE	95	46.6	80.2	100	144.1	Hi24_pos_timsOFF_17_1_2426	PC+
+SML	11	null	inchikey:SECPZKHBENQXJG-FPLPWBNLSA-N	C16H30O2	CCCCCC\C=C/CCCCCCCC(O)=O	null	FA 16:1	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	251.704810626458	256.87390000967	337.561206896552	258.548339419231	190.602915951973	243.146442706825	691.41624981052	1217.85303298743	1061.02275285416	400.778738946559	360.421639541893	9731.37655216901	239.554249646316	143.881524641903	174.276692001448	344.973251028807	256.883432119673	330.207908557306	null	916.171313328652	null	500.969961251424	1331.37266540588	null	2.42303835573826	null	0.783921038042059	2.36686918213918	134	3.337	253.21764	similar chromatogram in higher mz_229; similar chromatogram in higher mz_369; found in higher mz's MsMs_369; found in higher mz's MsMs_311; found in higher mz's MsMs_229	0.167	TRUE	1.9	253.2173	FA	TRUE	TRUE	TRUE	null	FALSE	89.1	75	75	100	48.49	Hi16_neg_timsOFF_11_1_2449	PC-
+SML	12	null	inchikey:ZQPPMHVWECSIRJ-KTKRTIGZSA-N	C18H34O2	CCCCCCCC\C=C/CCCCCCCC(O)=O	null	FA 18:1	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	821.602495063723	909.804370950585	926.519348659004	891.577725612937	867.293691633314	816.277343372912	1259.30801879642	1966.06479372311	1981.65356166586	847.331699346405	838.85744424352	15580.1011127238	694.476983349657	527.565590353646	515.169562070213	741.520576131687	668.096057954652	694.199464524766	null	1752.63443556535	null	1160.0112610531	2345.25761007759	null	1.98292977948165	null	0.413678374570638	2.11678832714892	153	3.774	281.24847	found in higher mz's MsMs_335; found in higher mz's MsMs_256; found in higher mz's MsMs_440	0.667	TRUE	2.24	281.2486	FA	TRUE	TRUE	TRUE	null	FALSE	87.8	75	75	100	30.28	Hi16_neg_timsOFF_11_1_2449	PC-
+SML	13	null	inchikey:QZZGJDVWLFXDLK-UHFFFAOYSA-N	C24H48O2	CCCCCCCCCCCCCCCCCCCCCCCC(O)=O	null	FA 24:0	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	840.599084544965	751.177062179673	610.245785440613	653.271604938272	657.529635982466	572.109276957235	764.407988479612	671.426305576647	650.908104196816	351.952902729719	344.473779385172	948.903080148363	556.272608553705	346.857246904589	338.020177343467	434.368312757202	474.935647756139	541.628153640202	null	583.83815319527	null	685.7416498107	481.93465657984	null	0.307367820312005	null	0.122368618439801	0.404624841025275	269	5.435	367.3595	null	0.417	TRUE	3.7	367.35815	FA	TRUE	TRUE	TRUE	null	FALSE	84.6	75	75	100	28.71	Hi05_neg_timsOFF_5_1_2433	PC-
+SML	14	null	inchikey:XMHIUKTWLZUKEX-UHFFFAOYSA-N	C26H52O2	CCCCCCCCCCCCCCCCCCCCCCCCCC(O)=O	null	FA 26:0	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2672.82014001077	2700.75785707378	2791.7224137931	2422.62554338376	2317.48942252716	2322.15069022106	2784.11346066394	3166.95359824517	2807.83888084901	1499.36005382545	1452.31846493872	1962.6592485083	1778.22962237458	1328.33478999757	1265.89992761491	1549.51440329218	1784.24461379245	2229.72072907013	null	2157.59743667678	null	2665.16355630753	1650.03131704603	null	0.276020735302425	null	0.10284158910734	0.19058840934382	321	5.948	395.38965	null	0.75	TRUE	4.14	395.38943	FA	TRUE	TRUE	TRUE	null	FALSE	83.7	75	75	100	151.26	Hi24_neg_timsOFF_17_1_2437	PC-
+SML	15	null	inchikey:UTOPWMOLSKOLTQ-UHFFFAOYSA-N	C28H56O2	CCCCCCCCCCCCCCCCCCCCCCCCCCCC(O)=O	null	FA 28:0	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	491.06183809011	619.158205202592	583.889655172414	447.169014084507	415.494187154565	489.357756540207	715.47946036077	751.783177254704	590.497025245216	683.561707035755	665.55736387382	858.450088695372	785.461530090325	668.877802055515	696.149203764025	794.240740740741	918.009784551698	935.044176706827	null	672.735706478842	null	567.098924345009	778.372488612675	null	0.228283406104845	null	0.205695423007702	0.137190756316282	341	6.499	423.4194	null	0.625	TRUE	4.59	423.42075	FA	TRUE	TRUE	TRUE	null	FALSE	81.6	75	75	100	60.23	Hi09_neg_timsOFF_8_1_2441	PC-
+SML	16	null	inchikey:ICAIHSUWWZJGHD-UHFFFAOYSA-N	C32H64O2	CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC(O)=O	null	FA 32:0	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	784.559145575301	594.596557392902	692.355268199234	573.222830812033	575.842672003049	536.352447147408	499.712672426861	614.283641272252	547.103151632095	684.57891195694	630.472071529034	551.25124979842	1039.98792033954	726.259124382941	703.809717698154	613.158436213992	604.373036033493	588.489341983318	null	642.244899799832	null	602.003154051237	682.486645548426	null	0.192557692932137	null	0.145046279198214	0.213500495723022	396	7.587	479.48114	null	0.708	TRUE	5.53	479.48334	FA	TRUE	TRUE	TRUE	null	FALSE	79.3	75	75	100	47.69	Hi05_neg_timsOFF_5_1_2440	PC-
+SML	17	null	inchikey:ASWBNKHCZGQVJV-UHFFFAOYNA-N	C24H50NO7P	CCCCCCCCCCCCCCCC(=O)OCC(O)COP([O-])(=O)OCC[N+](C)(C)C	null	LPC 16:0	null	null	[M+H]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	715.80297343988	767.79978546152	818.856266700909	875.951055557437	797.586863815961	806.181901132521	861.745908292671	770.380767906336	796.797616015207	920.053289711832	701.627386201278	831.945389594858	905.914481734723	949.959756104794	879.476865343263	869.242585944827	932.874781468532	1022.12690392826	null	845.7958099086	null	801.233682035827	890.357937781374	null	0.0985730768597403	null	0.0607925562311316	0.100018495343769	925	2.584	496.33945	null	0.783	TRUE	0.86	496.33978	LPC	TRUE	TRUE	TRUE	null	FALSE	84.7	38.1	87.3	100	21.21	Hi05_pos_timsOFF_5_1_2422	PC+
+SML	18	null	inchikey:SPJFYYJXNPEZDW-UTJQPWESNA-N	C26H50NO7P	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(O)COP([O-])(=O)OCC[N+](C)(C)C	null	LPC 18:2	null	null	[M+H]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	816.266548659513	776.095341366867	767.617326753863	805.732153005958	728.231484353703	735.464190506861	793.430830625075	911.934831267218	732.707372987897	756.32727122768	666.675468438484	733.13662631453	697.774211133729	682.695658878865	782.340614544156	721.528159575118	858.974207216395	731.558835261268	null	761.027285117621	null	785.275564391884	736.779005843358	null	0.0806178628552927	null	0.0731294840902502	0.0788841618319188	988	2.364	520.33936	null	0.609	TRUE	0.77	520.33978	LPC	TRUE	TRUE	TRUE	null	FALSE	86.8	50.2	74.9	100	15.48	Hi01_pos_timsOFF_2_1_2414	PC+
+SML	19	null	inchikey:WKQNRCYKYCKESD-QNEBEIHSNA-N	C26H48NO7P	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(O)COP([O-])(=O)OCC[N+](C)(C)C	null	LPC 18:3	null	null	[M+H]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	540.888713012842	462.707673831552	519.15680663328	596.265596242223	620.235250619617	610.058116997358	597.268964750979	576.197629706152	662.554539403949	879.484010795405	818.133778743926	675.803146386439	739.952415748908	886.19148027545	775.339803675752	661.306124209006	775.476155788656	794.157100858337	null	677.287628204435	null	576.148143466439	778.427112942431	null	0.183398548774235	null	0.104086367109224	0.10094584663766	965	2.075	518.32568	null	0.652	TRUE	0.55	518.3241	LPC	TRUE	TRUE	TRUE	null	FALSE	87.8	49.5	72.7	100	18.18	Hi01_pos_timsOFF_2_1_2421	PC+
+SML	20	null	inchikey:WKQNRCYKYCKESD-QNEBEIHSNA-N	C26H48NO7P	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(O)COP([O-])(=O)OCC[N+](C)(C)C	null	LPC 18:3	null	null	[M+H]1+	Chain resolved	[, , MS-DIAL total score, ]	89.4	null	null	null	null	null	324.712627049169	329.05705091208	315.167819296926	370.136927008645	414.150694503194	342.273719428193	334.743880571219	576.197629706152	373.28236141582	679.535421850156	717.161571873631	661.16481108565	718.863313441319	750.215009756995	670.327640649691	644.262151935578	651.668700223388	711.93848335771	null	532.492211892529	null	375.524745543489	689.459678241569	null	0.324317978688873	null	0.216642132482335	0.0527074682233987	966	2.014	518.3277	null	0.043	TRUE	0.55	518.3241	LPC	TRUE	TRUE	TRUE	null	FALSE	88.8	45.1	37.1	100	20.85	Hi20_pos_timsOFF_14_1_2411	PC+
+SML	21	null	inchikey:MLKLDGSYMHFAOC-UHFFFAOYNA-N	C28H56NO8P	CCCCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCCCC	null	PC 10:0_10:0	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	1175.88888888889	null	1175.88888888889	null	1175.88888888889	1175.88888888889	null	0	null	0	0	475	2.877	610.37189	null	0.75	TRUE	1.37	610.37256	IS (Yes); PC	TRUE	TRUE	TRUE	IS (Yes)	TRUE	87.8	62.9	70.2	100	79.44	Hi05_neg_timsOFF_5_1_2433	PC-
+SML	22	null	inchikey:MLKLDGSYMHFAOC-UHFFFAOYNA-N	C28H56NO8P	CCCCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCCCC	null	PC 10:0_10:0	null	null	[M+H]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	35134.4444444444	null	35134.4444444444	null	35134.4444444444	35134.4444444444	null	0	null	0	0	1106	2.877	566.38184	adduct linked to 1185_[M+H]+; found in higher mz's MsMs_1185	0.783	TRUE	1.37	566.38165	IS (Yes); PC	TRUE	TRUE	TRUE	IS (Yes)	TRUE	88.1	81.6	59.4	100	892.15	Hi16_pos_timsOFF_11_1_2417	PC+
+SML	23	null	inchikey:HBZNVZIRJWODIB-BCTRXSSUNA-N	C39H74NO8P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PE 16:0_18:2	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	6130.19942559684	6154.73958031138	6311.27950191571	6163.7556077204	6368.55774728416	6171.62882517618	6008.58367439745	6194.62195224838	5559.52098408104	4881.56641676278	4585.54139039582	6406.80245121755	5629.52486668843	4038.95994173343	4303.29370249729	5124.170781893	4951.47793771756	5355.25301204819	null	5574.41543331587	null	6118.09858874795	5030.73227788378	null	0.136638567056517	null	0.0381728006947108	0.142401947029602	511	4.956	714.50842	null	0.75	TRUE	4.23	714.50793	PE	TRUE	TRUE	TRUE	null	FALSE	97.2	69.2	85.3	100	437.29	Hi16_neg_timsOFF_11_1_2442	PC-
+SML	24	null	inchikey:QONZHKTZKTUIMU-SVNQLWEDNA-N	C39H72NO8P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PE 16:0_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	3647.34518039849	3682.2003674693	3420.21475095785	3476.14101895323	3878.61806746712	3408.13669273096	3529.27088070335	3529.45237492618	3507.24602026049	3602.93983083429	3216.15179827205	4621.63586518304	3994.106431603	3082.31909039411	3195.3918747738	3055.47736625514	3444.03020039515	3572.34826485429	null	3547.9458931351	null	3564.29170598522	3531.60008028499	null	0.102325132619635	null	0.0418741989571734	0.143603087057853	510	4.744	712.49329	similar chromatogram in higher mz_515	0.75	TRUE	3.98	712.49231	PE	TRUE	TRUE	TRUE	null	FALSE	96.7	73.5	83.2	100	291.12	Hi20_neg_timsOFF_14_1_2436	PC-
+SML	25	null	inchikey:YDTWOEYVDRKKCR-MLWYYCKJNA-N	C41H78NO8P	CCCCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PE 18:0_18:2	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	676.27858553222	645.766656996422	559.56091954023	583.343940184316	659.546598056032	766.217781639154	754.782704259512	743.747490086898	699.407139411481	807.660707420223	789.950673096243	878.930011288502	919.059092393079	747.670065549891	726.791259500543	720.890946502058	832.381973845141	884.91360313047	null	744.272230468467	null	676.516868411807	812.027592525128	null	0.133296661807344	null	0.108129717533084	0.0890997012177495	532	5.327	742.53839	null	0.75	TRUE	4.73	742.53925	PE	TRUE	TRUE	TRUE	null	FALSE	97.9	45.7	71.3	100	57.7	Hi20_neg_timsOFF_14_1_2436	PC-
+SML	26	null	inchikey:GKAFCSRKMWFPSJ-RQOIEFAZNA-N	C41H76NO8P	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PE 18:1_18:2	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	585.094956022258	528.075427908326	598.081417624521	511.576073726308	537.520392605298	527.157833767738	649.706684856753	566.069518265418	519.024762823605	632.701460976548	584.7548724131	713.383970327367	829.22624877571	614.065792668123	527.617897213174	712.868312757202	673.074419042243	614.644423849243	null	606.924692534608	null	558.034118622247	655.815266446968	null	0.139680027600716	null	0.0820130262381968	0.134662924108221	528	5.077	740.52252	ion correlated with 568	0.333	TRUE	4.41	740.52356	PE	TRUE	TRUE	TRUE	null	FALSE	97.7	61.8	77	100	50.06	Hi09_neg_timsOFF_8_1_2448	PC-
+SML	27	null	inchikey:GKAFCSRKMWFPSJ-RQOIEFAZNA-N	C41H76NO8P	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PE 18:1_18:2	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	99.9	null	null	null	null	null	592.693591814755	528.075427908326	598.081417624521	591.624847852547	542.562797789213	559.849792451009	649.706684856753	605.35509997469	519.024762823605	632.701460976548	584.7548724131	713.383970327367	829.22624877571	494.164522133204	513.254433586681	537.51646090535	500.82312541161	442.456801565235	null	579.736462177235	null	576.330491455047	583.142432899423	null	0.154205258365653	null	0.0731676676310143	0.21127342426475	529	5.033	740.52472	null	0.083	TRUE	4.41	740.52356	PE	TRUE	TRUE	TRUE	null	FALSE	97.9	63.9	45.1	100	47.64	Hi01_neg_timsOFF_2_1_2432	PC-
+SML	28	null	inchikey:SSCDRSKJTAQNNB-MAZCIEHSNA-N	C41H74NO8P	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PE 18:2_18:2	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2305.23613354873	2291.39706024562	2479.50363984674	2472.31098939315	2504.058414332	2415.11844772661	2533.053963923	2562.49135240024	2352.6286380447	1678.38811995386	1468.26632509544	2131.61860990163	1925.64762215693	1498.76588168649	1477.52162504524	1554.0987654321	1690.65142534575	1737.13335392853	null	2059.8827982226	null	2435.08873771787	1684.67685872733	null	0.204434686472287	null	0.0407185752755622	0.13306303387855	526	4.787	738.50586	null	0.75	TRUE	4.16	738.50793	PE	TRUE	TRUE	TRUE	null	FALSE	97.9	62.6	79.8	100	150.27	Hi01_neg_timsOFF_2_1_2432	PC-
+SML	29	null	inchikey:ZOXULAUECYWFFP-DYXXURTGNA-N	C41H72NO8P	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PE 18:2_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2245.39687668282	1938.32337298134	2058.81925287356	2380.30090419058	2503.04993329522	2457.00501978956	2403.11262695164	2530.34860372901	2066.73958835826	1686.52575932334	1689.4099859353	1935.3526850508	1940.61976275982	1524.45901108683	1713.08242851972	1866.98148148148	1832.03688023332	1779.63536196066	null	2030.62219640018	null	2287.01068653911	1774.23370626125	null	0.156220375270217	null	0.095406184346395	0.076305666376526	524	4.589	736.49158	null	0.75	TRUE	3.91	736.49231	PE	TRUE	TRUE	TRUE	null	FALSE	97.4	75.6	85	100	169.57	Hi20_neg_timsOFF_14_1_2450	PC-
+SML	30	null	inchikey:WIHSZOXPODIZSW-YTWBPVBXNA-N	C41H70NO8P	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COP(O)(=O)OCCN)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PE 18:3_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	685.776880272841	828.955613577023	838.327681992337	804.168144670492	927.80255384029	867.358528815523	669.759360315295	758.926010292753	729.187248753819	682.544502114571	600.702732569821	797.010320915981	830.37795189901	632.050983248361	590.817137169743	669.316872427984	594.416313858312	714.905571001957	null	734.578022652006	null	790.029113614486	679.126931689527	null	0.138459377181872	null	0.108712940209831	0.129107088972386	521	4.405	734.47815	null	0.708	TRUE	3.66	734.47662	PE	TRUE	TRUE	TRUE	null	FALSE	96.9	59.4	75.1	100	61.97	Hi01_neg_timsOFF_2_1_2446	PC-
+SML	31	null	inchikey:BIABMEZBCHDPBV-UHFFFAOYNA-N	C38H75O10P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCC(O)CO)OC(=O)CCCCCCCCCCCCCCC	null	PG 16:0_16:0	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	640.18506551786	887.289527125036	641.67040229885	473.851938793253	546.596721936345	535.330823438556	575.91283916932	613.390787142496	422.8775526612	1023.30815071126	1095.08639742817	1592.31398161587	1232.32234193057	935.229910172372	988.206297502714	926.041152263374	1031.51641734876	1142.10524147874	null	850.179752696375	null	593.011739786991	1107.34776560576	null	0.368948385549647	null	0.223496333953449	0.186627972117883	515	4.747	721.5014	similar chromatogram in higher mz_510	0.708	TRUE	4.09	721.5025	PG	TRUE	TRUE	TRUE	null	FALSE	97.6	80.7	92.8	100	65.43	Hi16_neg_timsOFF_11_1_2442	PC-
+SML	32	null	inchikey:NOFOTAHTYLXZNV-PEZBUJJGNA-N	C38H73O10P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCC(O)CO)OC(=O)CCCCCCC\C=C/CCCCCC	null	PG 16:0_16:1	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1185.38718362951	1189.1931147858	1266.10795019157	864.89480090419	872.336096817229	982.802007915822	880.713506139154	909.818358221547	986.997909631774	1446.46539792388	1549.06881655616	1670.8203515562	1446.53912286429	1074.82924658089	1386.55302207745	1570.14403292181	1459.65547088155	1521.35392853465	null	1236.87112878519	null	1015.36121424851	1458.38104332188	null	0.223729175798341	null	0.154247339113787	0.114319033640498	513	4.668	719.48767	null	0.75	TRUE	3.77	719.48688	PG	TRUE	TRUE	TRUE	null	FALSE	95.5	64.8	74.7	100	97.84	Hi05_neg_timsOFF_5_1_2433	PC-
+SML	33	null	inchikey:PAZGBAOHGQRCBP-ZCXUNETKNA-N	C40H77O10P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCC(O)CO)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	PG 16:0_18:1	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1036.26395620176	1127.78899526158	1160.68342911877	874.095809424448	1000.41318848866	893.92074524568	1062.79179930271	1276.78140555134	1097.60974433189	871.744617454825	794.203435804702	894.28995323335	1086.05604527152	841.87820668447	869.468331523706	648.687242798354	828.399284975068	899.08093914118	null	959.119840545223	null	1058.92767476965	859.312006320797	null	0.162517210370293	null	0.120101365309025	0.132899520709033	540	4.815	747.51672	null	0.625	TRUE	4.27	747.51819	PG	TRUE	TRUE	TRUE	null	FALSE	98.2	73.4	93.9	100	77.46	Hi01_neg_timsOFF_2_1_2446	PC-
+SML	34	null	inchikey:ATBOMIWRCZXYSZ-BCTRXSSUNA-N	C40H75O10P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCC(O)CO)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PG 16:0_18:2	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1715.39203015617	1786.85987815492	1826.68256704981	1757.39262736915	1505.6621879169	1646.85741866976	1661.96574200394	1705.3513878343	1727.2463418556	1153.51038062284	1206.72141852522	1675.94033220448	1376.28523234302	1163.8987618354	1125.13798407528	1220.58641975309	1300.34791607865	1446.15806817012	null	1500.11092747881	null	1703.71224233451	1296.50961262312	null	0.167236956990894	null	0.0548294594804985	0.1374265282871	538	4.609	745.50269	null	0.75	TRUE	4.02	745.5025	PG	TRUE	TRUE	TRUE	null	FALSE	98.2	68.3	95.6	100	100.1	Hi20_neg_timsOFF_14_1_2450	PC-
+SML	35	null	inchikey:MLANVLMRGHBUJH-SVNQLWEDNA-N	C40H73O10P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCC(O)CO)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PG 16:0_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	3519.11820140011	3610.56222802437	4032.48793103448	4089.84828725439	4229.56946826758	3690.10483637417	4061.06783386388	4134.80747490087	3618.70871522753	2148.33679354095	1989.22975688166	2775.02951136913	2297.6477309827	1808.79630978393	1997.47900832429	1932.30864197531	2020.21892934425	2344.14921223355	null	3016.63727059906	null	3887.36388626082	2145.91065493731	null	0.310560209222124	null	0.0700887536828834	0.135838991744968	534	4.428	743.48468	null	0.375	TRUE	3.77	743.48688	PG	TRUE	TRUE	TRUE	null	FALSE	97.6	56.5	85.8	100	319.18	Hi01_neg_timsOFF_2_1_2446	PC-
+SML	36	null	inchikey:MLANVLMRGHBUJH-SVNQLWEDNA-N	C40H73O10P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OCC(O)CO)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PG 16:0_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2762.10411057261	2653.68136543855	2827.20181992337	2709.69700921579	2652.30512673909	2591.85934935805	2938.92011520388	3022.31122922467	2863.14479819907	2914.29209919262	2494.24532851115	3266.54765360426	3224.76874523887	2156.50999433519	2298.15418023887	2621.10905349794	3066.67042995578	3022.00175059211	null	2782.52911994677	null	2780.13610265279	2784.92213724075	null	0.106291966862478	null	0.0518187031836746	0.145908713175642	535	4.502	743.48651	ion correlated with 581	0.375	TRUE	3.77	743.48688	PG	TRUE	TRUE	TRUE	null	FALSE	97.1	45.4	85.2	100	190.12	Hi20_neg_timsOFF_14_1_2450	PC-
+SML	37	null	inchikey:BFIMUUYOALOYGB-MVXJGUQMNA-N	C40H71O10P	CCCCCC\C=C/CCCCCCCC(=O)OCC(COP(O)(=O)OCC(O)CO)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PG 16:1_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	8774.52468138575	8368.35808915966	8572.8382183908	9097.95722483046	8826.22603392415	7900.21614055411	8875.31415795058	8442.82865097444	7908.74618105805	6738.98260284506	6172.88507132811	7956.44992743106	7040.36119273044	5163.46257182164	5284.79705030764	5969.98559670782	6326.50127011008	7215.53320976212	null	7479.77599284844	null	8529.667708692	6429.88427700489	null	0.171173500934946	null	0.0491753882264982	0.141466426875758	531	4.352	741.47028	null	0.75	TRUE	3.45	741.47119	PG	TRUE	TRUE	TRUE	null	FALSE	95.6	53.8	68	100	552.86	Hi01_neg_timsOFF_2_1_2432	PC-
+SML	38	null	inchikey:BSNJSZUDOMPYIR-BCTRXSSUNA-N	C43H79O13P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OC1C(O)C(O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PI 16:0_18:2	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1369.65410159756	1422.52876897785	1371.53247126437	926.541557989915	982.260529826568	939.893812144029	891.943004395937	978.568126212773	930.841132014793	1034.49740484429	986.640948362467	1131.51572327044	1301.42452932855	972.056728979526	1111.73208469055	1087.63991769547	1099.22212813999	1023.31757800433	null	1086.76725265219	null	1090.4181671582	1083.11633814618	null	0.155388258042548	null	0.206565450212996	0.0915619762924703	594	4.506	833.51807	null	0.75	TRUE	4.16	833.51855	PI	TRUE	TRUE	TRUE	null	FALSE	99.4	75	85.4	100	92.44	Hi01_neg_timsOFF_2_1_2432	PC-
+SML	39	null	inchikey:UHAJRYVOXHROHT-SVNQLWEDNA-N	C43H77O13P	CCCCCCCCCCCCCCCC(=O)OCC(COP(O)(=O)OC1C(O)C(O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PI 16:0_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	866.244480344642	846.35344744222	898.135823754789	763.68370718136	729.131789594054	800.952987740129	648.10247082007	611.605078882983	676.433912204535	918.536043829296	839.920634920635	1235.62199645219	1183.95081075199	857.294084324674	835.953583061889	826.331275720165	1074.33032270204	993.893110905159	null	867.026420035157	null	760.071521996087	973.981318074226	null	0.195097756283579	null	0.133197122622651	0.16173755275444	591	4.347	831.50116	similar chromatogram in higher mz_573	0.75	TRUE	3.91	831.50293	PI	TRUE	TRUE	TRUE	null	FALSE	99	98.4	84.9	100	73.87	Hi24_neg_timsOFF_17_1_2444	PC-
+SML	40	null	inchikey:PUAZHUYVSFVFNU-SVNQLWEDNA-N	C43H76O12S	CCCCCCCCCCCCCCCC(=O)OCC(COC1OC(CS(O)(=O)=O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	SQDG 16:0_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	27785.3545178869	26340.2334563432	25518.9256385327	24390.9523540681	25469.2769208113	25368.800058445	27899.8777194461	27229.1944444444	26523.8336852888	16150.9197171934	15979.4989949605	15476.3799967595	14336.0049817028	15308.1372740915	14865.3467776975	15708.8611120095	16350.2621163559	16378.3223271137	null	20948.899005175	null	26280.7165328074	15617.0814775427	null	0.265793945244853	null	0.0456002450668837	0.0444973714937099	2041	4.316	834.53833	ion correlated with 1661	0.304	TRUE	3.96	834.53955	SQDG	TRUE	TRUE	TRUE	null	FALSE	99.3	74	95.6	100	1262.12	Hi01_pos_timsOFF_2_1_2407	PC+
+SML	41	null	inchikey:LCFUHZTZHHVDNX-YTWBPVBXNA-N	C45H74O12S	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COC1OC(CS(O)(=O)=O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	SQDG 18:3_18:3	null	null	[M-H]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1232.87865733262	1166.67827096026	1275.23122605364	1267.89897409146	1234.3807890223	1212.66734240757	1278.55858723662	1280.35282207036	1356.27126547676	659.148788927336	613.461020695198	629.757619738752	765.882576994232	670.590677348871	630.077271082157	521.471193415638	728.832063223257	777.023890433529	null	961.175724250587	null	1256.10199273907	666.249455762108	null	0.323218176868843	null	0.0422443967299543	0.121672203496397	596	4.013	837.48181	null	0.667	TRUE	3.63	837.48285	SQDG	TRUE	TRUE	TRUE	null	FALSE	99.2	74.4	91.3	100	89.01	Hi05_neg_timsOFF_5_1_2440	PC-
+SML	42	null	inchikey:LCFUHZTZHHVDNX-YTWBPVBXNA-N	C45H74O12S	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COC1OC(CS(O)(=O)=O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	SQDG 18:3_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	3483.93326922368	3282.27495321545	2927.38698414446	2790.90383869863	2988.22606368812	3007.85995861139	3240.08654080597	3305.65033861341	3531.89204142393	1482.22758326804	1518.46664947251	1390.64185357498	1295.60441567932	1508.86993837376	1448.2927484011	1633.94880861263	1739.06286421911	1612.60606597822	null	2343.77416200026	null	3173.13488760278	1514.41343639774	null	0.373842374191072	null	0.080905382701162	0.0882986392944643	2115	4.023	856.52325	adduct linked to 2129_[M+H]+; adduct linked to 2243_[M+H]+	0.783	TRUE	3.63	856.52393	SQDG	TRUE	TRUE	TRUE	null	FALSE	99.1	47.4	87	100	111.29	Hi09_pos_timsOFF_8_1_2409	PC+
+SML	43	null	inchikey:LOZJMRGYMGMBTB-BCTRXSSUNA-N	C43H78O12S	CCCCCCCCCCCCCCCC(=O)OCC(COC1OC(CS(O)(=O)=O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	SQDG 34:2	null	null	[M-H]1-	Class resolved	[, , MS-DIAL total score, ]	90.2	null	null	null	null	null	359.985370669539	412.431002804371	326.410536398467	359.759433142062	366.078616352201	312.616854908775	361.750265272093	346.427402345398	463.718845473549	500.464821222607	635.788024914607	677.544105789389	735.938295788443	526.709152706968	580.283930510315	669.316872427984	784.589707404271	710.546390690969	null	507.242201601223	null	367.686480818495	646.79792238395	null	0.31715360148523	null	0.123786220441487	0.147515705497156	574	4.472	817.51349	null	0.125	TRUE	4.21	817.5141	SQDG	TRUE	TRUE	TRUE	null	FALSE	99.6	26.2	78.6	100	53.63	Hi24_neg_timsOFF_17_1_2444	PC-
+SML	44	null	inchikey:PUAZHUYVSFVFNU-SVNQLWEDNA-N	C43H76O12S	CCCCCCCCCCCCCCCC(=O)OCC(COC1OC(CS(O)(=O)=O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	SQDG 34:3	null	null	[M-H]1-	Class resolved	[, , MS-DIAL total score, ]	97.4	null	null	null	null	null	1996.54155447855	2323.12252199981	2160.18898467433	1844.8022083116	1850.56270249666	1753.10628439039	2221.03433378809	2298.20652999241	2122.89636597524	1502.411668589	1489.53013863773	2114.55200774069	1734.46490368919	1292.3644088371	1234.30030763663	1345.51028806584	1427.79395992097	1627.0640510761	null	1796.58073446113	null	2063.38460956745	1529.77685935481	null	0.201107796360264	null	0.101973867740206	0.176574749164792	572	4.32	815.50018	similar chromatogram in higher mz_621; adduct linked to 578_[M-H]-	0.75	TRUE	3.96	815.49847	SQDG	TRUE	TRUE	TRUE	null	FALSE	99.2	96.6	88.7	100	149.2	Hi20_neg_timsOFF_14_1_2443	PC-
+SML	45	null	inchikey:MDCUASFVKLEFPW-OXQPSHBUNA-N	C55H102O6	CCCCCCCCCCCCCCCCCC(=O)OC(COC(=O)CCCCCCCCCCCCCCC)COC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	TG 16:0_18:0_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	605.472439939748	692.218053879474	620.667914075542	578.413332881677	679.682718730123	628.916173164201	562.135496236216	484.550447658402	518.784534775118	904.11535870895	758.586066999906	766.072880741307	584.076442171071	643.309370866623	490.931862146836	653.352270481406	550.895189879565	599.822186765944	null	629.000152227895	null	596.760123482278	661.240180973512	null	0.166890020399575	null	0.115302942374839	0.193334445112747	2229	9.72	876.80072	adduct linked to 2241_[M+H]+	0.174	TRUE	8.98	876.80145	TG	TRUE	TRUE	TRUE	null	FALSE	97.2	20.9	90	100	22.41	Hi01_pos_timsOFF_2_1_2421	PC+
+SML	46	null	inchikey:KGLAHZTWGPHKFF-FBSASISJNA-N	C55H100O6	CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/CCCCC)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	TG 16:0_18:1_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	998.356778745096	1216.68153278416	1230.70133118094	1222.28496475202	1134.4558497755	1262.54686037011	983.737118413377	880.175906795225	853.093099755412	1656.0959214813	1656.97980505099	1544.34437423327	1198.41116156608	1197.5307093246	1315.27734190142	1114.67578668219	1190.08716977467	1022.12690392826	null	1204.30903425081	null	1086.8926047302	1321.72546377142	null	0.191838480855527	null	0.147225739373469	0.180313075659542	2222	9.376	874.78516	null	0.957	TRUE	8.65	874.78583	TG	TRUE	TRUE	TRUE	null	FALSE	97.2	46.3	93.9	100	40.63	Hi01_pos_timsOFF_2_1_2407	PC+
+SML	47	null	inchikey:MVAGPZSVOSGBMR-NTBFVYIFNA-N	C55H96O6	CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	TG 16:0_18:2_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	562.416621988477	549.350146620727	563.628339417509	472.489903609107	644.014237863819	559.141365346883	445.023934520337	443.71754476584	528.311462792691	1637.26018484153	1660.86335146908	1901.76372782754	1816.41355092762	2584.49070861285	2900.96100359494	1770.30058680005	2210.29899354118	2287.17245047201	null	1307.64545083401	null	529.78817299171	2085.50272867631	null	0.655293206442342	null	0.123738825997596	0.211535859007978	2187	8.774	870.7533	null	0.522	TRUE	8.12	870.75452	TG	TRUE	TRUE	TRUE	null	FALSE	97.6	10.5	92.3	100	57.83	Hi20_pos_timsOFF_14_1_2425	PC+
+SML	48	null	inchikey:GLKWVCJIQVMKME-HTINPRBKNA-N	C55H94O6	CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	TG 16:0_18:3_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	276.274831853989	141.946178824819	232.992160891286	213.037009435844	232.83591676615	225.353771193769	134.67829597326	202.349718778696	137.707414072193	1346.03071833432	1558.59662912609	1660.23119536452	2002.54780172939	2734.53371056425	2791.57333377613	2131.63279899673	2734.32124732906	2618.84982788932	null	1187.52736449443	null	199.68614419889	2175.36858478998	null	0.916836807080796	null	0.252384898099	0.260387993918311	2171	8.528	868.73828	adduct linked to 2258_[M+H]+; adduct linked to 2216_[M+H-H2O]+	0.391	TRUE	7.86	868.73889	TG	TRUE	TRUE	TRUE	null	FALSE	97.6	30.5	87.3	100	78.97	Hi20_pos_timsOFF_14_1_2418	PC+
+SML	49	null	inchikey:WHSWXEYWNPTUPW-KPJCRDJJNA-N	C55H98O6	CCCCCCCC\C=C/CCCCCCCC(=O)OC(COC(=O)CCCCCCC\C=C/CCCCCC)COC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	TG 16:1_18:1_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	966.961911488961	1191.79486506812	1231.66810363277	1237.75692633116	1243.44287464476	1177.68560761932	817.829072649217	839.343003902663	764.752494501552	1948.77429080695	1823.97230102878	2007.89165875827	1573.43041564452	1793.01387331922	1942.72501598213	1595.31580479286	1449.21905351593	1598.59152890425	null	1400.23160014397	null	1052.35942887095	1748.10377141699	null	0.29116968455302	null	0.192579125885258	0.114221774917757	2212	9.058	872.76984	adduct linked to 2269_[M+H]+	1	TRUE	8.32	872.77014	TG	TRUE	TRUE	TRUE	null	FALSE	97	43.2	88.6	100	47.37	Hi09_pos_timsOFF_8_1_2409	PC+
+SML	50	null	inchikey:GLZHPWPMVDTTOB-HHDDAWPXNA-N	C55H92O6	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OC(COC(=O)CCCCCCC\C=C/C\C=C/CCC)COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	TG 16:2_18:2_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	44.8498103659073	76.5034600159738	88.9430655684577	114.254485507492	61.4290503808566	55.6312656921857	98.5688977775309	77.1288165748393	34.6433746093568	475.240124449576	485.443302261032	507.462290427362	633.589986719325	827.112048257087	913.605818326733	720.391894756889	984.701158216783	939.908286427632	null	396.63372979639	null	72.4391362769556	720.828323315824	null	0.913574688185675	null	0.35651124106198	0.283861510285256	2163	8.218	866.72345	ion correlated with 2197; adduct linked to 2197_[M+H]+	0.261	TRUE	7.53	866.72321	TG	TRUE	TRUE	TRUE	null	FALSE	97.4	24.6	80.5	100	37.35	Hi24_pos_timsOFF_17_1_2419	PC+
+SML	51	null	inchikey:AUCYLDGKLYYVLG-ATRVVKILNA-N	C55H88O6	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COC(=O)CCCCC\C=C/C\C=C/C\C=C/CC)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	TG 16:3_18:3_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	11.6609506951359	40.5560510928054	16.435131681128	16.6621124698426	19.8158227035021	0	16.5908045764161	14.5183654729109	0	1046.10783491645	976.064666412848	1012.48485830459	1083.79647511178	1629.84210869707	1756.32842661087	1188.53299986704	1605.65793147824	1681.74444887648	null	673.155499387062	null	15.1376931879712	1331.17330558615	null	1.059883839946	null	0.790265268286919	0.246112462496224	2137	7.645	862.69177	null	0.391	TRUE	7	862.69189	TG	TRUE	TRUE	TRUE	null	FALSE	97.7	35.3	83.8	100	42.15	Hi20_pos_timsOFF_14_1_2425	PC+
+SML	52	null	inchikey:CNGSOZKJBWHOEG-VBOJLMESNA-N	C57H104O6	CCCCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/CCCCC)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	TG 18:0_18:1_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	452.983084695664	516.167922999341	452.449507456937	627.209519400502	498.367940993078	484.652043487855	465.518457820616	401.069846189164	484.141160165761	767.91849377523	677.031592220053	664.824394910847	457.541828325533	562.661257317746	555.689362679574	485.185077383583	431.886472902098	414.830297389531	null	522.229347784062	null	486.95105368988	557.507641878244	null	0.194125404491796	null	0.127522898651592	0.221020597786215	2293	9.8	902.81689	null	0.043	TRUE	9.19	902.81714	TG	TRUE	TRUE	TRUE	null	FALSE	98	35.7	74.5	100	21.54	Hi09_pos_timsOFF_8_1_2423	PC+
+SML	53	null	inchikey:JTMWOTXEVWLTTO-KTKRTRQNNA-N	C57H102O6	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/CCCCC)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	TG 18:1_18:1_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	853.940389366875	797.295095347197	854.626847418659	966.402523250869	801.550028356661	801.46738709081	783.671533815419	690.529757805326	549.963571923539	1118.55297583864	1109.39976010054	1133.2511245361	877.490039494058	877.751561415684	889.102980287319	861.288732217228	781.234642094017	860.492576341799	null	867.111751483374	null	788.82745937504	945.39604359171	null	0.168592800670738	null	0.14677508316849	0.142776526773084	2289	9.452	900.79791	adduct linked to 2299_[M+H]+	0.826	TRUE	8.85	900.80145	TG	TRUE	TRUE	TRUE	null	FALSE	97.9	37.3	87.1	100	28.6	Hi16_pos_timsOFF_11_1_2424	PC+
+SML	54	null	inchikey:VVEBTVMJPTZDHO-WECKWCTPNA-N	C57H100O6	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/CCCCC)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	TG 18:1_18:2_18:2	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	914.03913525719	906.980778984557	931.001871113312	1147.30545863773	1082.93471074639	1035.30728355966	702.66937029527	724.103477961433	834.905328085499	1564.81504391934	1568.95275290766	1667.55036301491	1497.32626383887	1750.81427902039	1823.71123121926	1385.10681342058	1381.07696556915	1311.76067012365	null	1235.02009987083	null	919.91637940456	1550.12382033709	null	0.292392238022693	null	0.165167327465182	0.112870729902043	2284	9.13	898.78479	adduct linked to 2295_[M+ACN+Na]+	1	TRUE	8.59	898.78583	TG	TRUE	TRUE	TRUE	null	FALSE	98.4	38.5	88	100	44.96	Hi20_pos_timsOFF_14_1_2418	PC+
+SML	55	null	inchikey:OTUIORVXGJUHBH-QSVDUOTDNA-N	C57H98O6	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	TG 18:1_18:2_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	827.927499354648	840.616331741784	851.726530063165	892.61316802728	880.81331917067	823.154151682679	647.041378480227	582.549414600551	626.178996064124	2216.82131221906	2139.83407636663	2462.8999143578	2694.82050791331	3258.74644863194	3297.38191901832	2108.90750263216	2752.5564539627	2839.34521118646	null	1707.99634085964	null	774.735643242792	2641.25703847649	null	0.592440378795485	null	0.155361167677909	0.170008438470789	2280	8.833	896.76971	ion correlated with 2291; adduct linked to 2339_[M+NH4]+; adduct linked to 2291_[M+H]+	0.783	TRUE	8.32	896.77014	TG	TRUE	TRUE	TRUE	null	FALSE	98.6	43.6	90.3	100	65.44	Hi20_pos_timsOFF_14_1_2418	PC+
+SML	56	null	inchikey:QJTGLEICRFCRDW-DKBXVOLBNA-N	C55H90O6	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OC(COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC)COC(=O)CCCCC\C=C/C\C=C/C\C=C/CC	null	TG 18:2_16:3_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	43.055817951271	19.3562971124753	27.0696286512697	57.1272427537459	47.5579744884051	43.373529183738	44.89276532442	18.1479568411387	10.393012382807	870.790593884742	776.709283617651	960.030823476765	939.840428925193	1301.62304192839	1303.02592288171	1153.30879050196	1449.21905351593	1388.37347279469	null	580.771979789795	null	34.5526916321412	1126.99126794745	null	1.01075541080168	null	0.466160263553759	0.218604233540147	2154	7.923	864.7066	ion correlated with 2176; ion correlated with 1462; adduct linked to 2176_[M+NH4]+	0.391	TRUE	7.27	864.70758	TG	TRUE	TRUE	TRUE	null	FALSE	97.6	37.3	96.1	100	39.08	Hi24_pos_timsOFF_17_1_2426	PC+
+SML	57	null	inchikey:NGPHUAVENUDDAO-JZRYOQFWNA-N	C57H96O6	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	TG 18:2_18:2_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1236.95776989172	1277.51560942337	1085.68546340628	859.288943087595	1021.50566036553	1080.56661836008	829.540228820804	730.455262855831	984.737923270967	4768.33917549865	5298.45182974508	6340.8389077919	7788.29717394204	10345.464984549	10660.4847498623	6710.78001645771	9931.46938131313	9353.30204316802	null	4461.31565232278	null	1011.80594216469	7910.82536248087	null	0.867655195537169	null	0.180877000775102	0.283617018484323	2275	8.56	894.75342	adduct linked to 2285_[M+Na]+	0.783	TRUE	8.06	894.75452	TG	TRUE	TRUE	TRUE	null	FALSE	98.6	46.9	86.6	100	183.59	Hi24_pos_timsOFF_17_1_2419	PC+
+SML	58	null	inchikey:IMPMCCKWZKDAGE-DJOODRDWNA-N	C57H94O6	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	TG 18:2_18:3_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1231.57579264781	963.206213454128	1036.3800683629	796.210945880334	1043.30306533939	1107.910799802	686.078565718854	709.585112488522	806.32454403278	8218.17678621341	9222.12822748691	10174.8628953236	10851.7185134924	15758.2662799457	16520.1634467165	11542.1780235654	15369.3999490093	16240.9798637888	null	6793.24717184826	null	931.175011969635	12655.3193317269	null	0.948468177471608	null	0.204156379840724	0.260442832388297	2266	8.29	892.73846	adduct linked to 2282_[M+Na]+; adduct linked to 2330_[M+H]+	0.783	TRUE	7.8	892.73889	TG	TRUE	TRUE	TRUE	null	FALSE	98.6	50.2	87.4	100	323.79	Hi20_pos_timsOFF_14_1_2425	PC+
+SML	59	null	inchikey:UBEIMDKGOYBUKT-FLIQGJDUSA-N	C57H92O6	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	TG 18:3_18:3_18:3	null	null	[M+NH4]1+	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	451.189092281027	484.82915624581	456.316597264261	407.03160462044	394.334871799692	427.134972178985	291.80297460873	286.737718089991	278.013081240088	5876.74983160818	6163.18816550606	7461.89141957735	7890.07501551345	10186.0442949756	11236.3014437886	7787.95906413836	10111.9019522145	10715.515046758	null	4494.83423902273	null	386.37667425878	8603.29180378668	null	0.988963583752979	null	0.207760556659555	0.232613005219982	2259	8.022	890.72278	ion correlated with 2277; adduct linked to 2277_[M+H]+; adduct linked to 2326_[M+H]+	0.478	TRUE	7.53	890.72321	TG	TRUE	TRUE	TRUE	null	FALSE	98.7	39.6	74.4	100	318.27	Hi24_pos_timsOFF_17_1_2412	PC+
+SML	60	null	inchikey:AACQRBFCQOPWRP-UHFFFAOYNA-N	C28H56NO8P	CCCCCCCCCCCC(=O)OC(COC(=O)CCCCCCC)COP([O-])(=O)OCC[N+](C)(C)C	null	PC 20:0	null	null	[M+Na]1+	Class resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2050.53332992928	2124.58404020265	1982.85029870551	1898.29067067135	1966.72040332259	2056.47102499419	2148.0212278054	2229.47649793388	2289.92706167849	2196.53667276085	2094.52603482227	2255.52349759662	2014.46772912063	2097.788721033	2077.49062519891	1981.64584299056	2327.38821508353	2125.53812288555	null	2106.54333426307	null	2082.9860616937	2130.10060683244	null	0.0563125635193061	null	0.0611177600217988	0.0523757425607469	1185	2.876	588.3642	adduct linked to 1106_[M+IsoProp+Na+H]+; found in higher mz's MsMs_1106	0.783	TRUE	1.37	588.36359	PC	TRUE	TRUE	TRUE	IS (NO)	TRUE	88.1	20.3	84.9	100	45.76	Hi16_pos_timsOFF_11_1_2424	PC+
+SML	61	null	inchikey:NPJICTMALKLTFW-UHFFFAOYNA-N	C35H60O6	CCC(CCC(C)C1CCC2C3CC=C4CC(CCC4(C)C3CCC12C)OC1OC(CO)C(O)C(O)C1O)C(C)C	null	ST 29:1;O;Hex	null	null	[M+NH4]1+	Lipid assigned	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2946.63254104011	2583.60480029849	2932.22084640361	2756.38946286824	2672.16369156726	2605.2404594493	3060.51547950829	2838.34044995409	3164.67227056474	3204.97303439775	3306.1925172658	3518.07991728969	3037.74764978455	3510.06847690054	3398.01857525163	3559.91767550999	3860.1053200272	3821.297108836	null	3154.23223760652	null	2839.97555573935	3468.48891947368	null	0.125977074699971	null	0.0715071689352339	0.0774066159880186	1213	4.161	594.47192	adduct linked to 1232_[M+H]+; adduct linked to 1285_[M+Na]+; similar chromatogram in higher mz_1429	0.783	TRUE	1.92	594.47284	SHex	TRUE	TRUE	TRUE	null	FALSE	75.7	43.2	73.2	100	83.5	Hi24_pos_timsOFF_17_1_2412	PC+
+SML	62	null	inchikey:WVWINZZVFAFVMJ-SVNQLWEDNA-N	C49H86O15	CCCCCCCCCCCCCCCC(=O)OCC(COC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	DGDG 16:0_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	496.760814934482	648.836862972633	470.355555555556	530.898191618849	470.960644177625	409.671107249735	494.900030316811	575.890913692736	541.147129763628	406.881968473664	333.841872614025	716.797290759555	348.966046359778	292.901675163875	285.354144046326	428.637860082304	371.385737134255	409.762949232829	null	457.441710786037	null	515.491250031339	399.392171540735	null	0.255767023277733	null	0.134255923980912	0.323724936674601	615	4.643	959.59558	null	0.25	TRUE	3.77	959.59485	DGDG	TRUE	TRUE	TRUE	null	FALSE	95.7	63.9	83.3	100	57.82	Hi01_neg_timsOFF_2_1_2432	PC-
+SML	63	null	inchikey:KDYAPQVYJXUQNY-YTWBPVBXNA-N	C51H84O15	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	DGDG 18:3_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1189.18650152576	1188.16971279373	1209.34090038314	1217.29342723005	1278.75395464075	1088.0292499276	1273.74594512657	1233.03155319328	1214.17760090047	1279.64379084967	1142.92997789833	1619.62054507338	1251.90129502666	996.03698308651	1138.54388346001	1230.9012345679	1187.83695549911	1206.4031510658	null	1219.1970367916	null	1210.19209396904	1228.20197961415	null	0.100332208282758	null	0.0463570135303511	0.137373710041028	620	4.301	981.57684	ion correlated with 577; ion correlated with 600	0.75	TRUE	3.44	981.57922	DGDG	TRUE	TRUE	TRUE	null	FALSE	96	70.1	84.2	100	118.47	Hi01_neg_timsOFF_2_1_2446	PC-
+SML	64	null	inchikey:GJPFUHJUTMNEJR-ZCXUNETKNA-N	C43H80O10	CCCCCCCCCCCCCCCC(=O)OCC(COC1OC(CO)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	MGDG 16:0_18:1	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	462.566953868246	454.390484479257	487.588409961686	353.318727177882	343.892033542977	401.498117578917	526.182204032136	600.890829325909	495.200675349735	326.522779700115	221.143660839863	351.572004515401	435.343780607248	351.139435137978	266.202859211003	257.87037037037	331.558848433531	405.403768921841	null	392.904774614116	null	458.392048368527	327.417500859706	null	0.254885953007016	null	0.180108661128733	0.212624588368702	563	5.44	801.573	null	0.125	TRUE	4.69	801.57336	MGDG	TRUE	TRUE	TRUE	null	FALSE	97	64.6	64.7	100	53	Hi09_neg_timsOFF_8_1_2434	PC-
+SML	65	null	inchikey:MZJVEEJEYSKNPH-BCTRXSSUNA-N	C43H78O10	CCCCCCCCCCCCCCCC(=O)OCC(COC1OC(CO)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	MGDG 16:0_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	682.927391850655	523.981819940044	554.492432950192	411.285080855503	477.011530398323	430.103581426779	623.237153251478	655.354931241036	672.179610869915	635.7530757401	519.900241109102	590.504434768586	632.285014691479	587.516225621105	671.252533478104	803.409465020576	702.944585567786	808.627947688189	null	610.153725359386	null	558.952614753769	661.354835965003	null	0.182524143390301	null	0.187617952005675	0.147064009496524	560	5.171	799.55762	null	0.542	TRUE	4.44	799.55768	MGDG	TRUE	TRUE	TRUE	null	FALSE	97.2	66.8	67.5	100	52.83	Hi24_neg_timsOFF_17_1_2451	PC-
+SML	66	null	inchikey:XKIFNKHMSAPDGD-RUGCENDANA-N	C43H76O10	CCCCCC\C=C/CCCCCCCC(=O)OCC(COC1OC(CO)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	MGDG 16:1_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	765.562556094059	819.74499564839	908.272796934866	799.567640410364	642.402420430722	621.147214982141	818.951265726845	744.640344216654	758.967358096157	727.301518646674	606.018685955395	1102.50249959684	858.0188268582	719.407623209517	623.374321389794	754.127572016461	736.797440963402	954.660488106271	null	775.636976071264	null	764.361843615578	786.91210852695	null	0.162493479294966	null	0.116834245234089	0.202907295063333	559	4.949	797.54108	ion correlated with 550	0.75	TRUE	4.12	797.54205	MGDG	TRUE	TRUE	TRUE	null	FALSE	96.3	32.6	80.1	100	59.21	Hi09_neg_timsOFF_8_1_2448	PC-
+SML	67	null	inchikey:YFHGYPICICXDKV-ZJCTUUHQNA-N	C43H74O10	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OC(COC1OC(CO)C(O)C(O)C1O)COC(=O)CCCCCCC\C=C/C\C=C/CCC	null	MGDG 16:2_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	934.632202477114	817.698191664249	773.451053639847	688.23543731525	699.885839527349	713.09334877884	768.41852357132	876.782755420569	755.563917028461	1043.65224913495	963.250753465943	1348.2615707144	1166.67526390249	882.987213725014	938.412956930872	1337.48765432099	1266.49506068304	1284.86839666358	null	958.880688275793	null	780.862363269222	1136.89901328236	null	0.238943019725217	null	0.105974162874977	0.160751104567975	557	4.705	795.52484	null	0.75	TRUE	3.86	795.52643	MGDG	TRUE	TRUE	TRUE	null	FALSE	96.2	70.9	61.8	100	71.72	Hi24_neg_timsOFF_17_1_2451	PC-
+SML	68	null	inchikey:XPMIGHITDUXBTF-NOGDRUJUNA-N	C43H72O10	CCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COC1OC(CO)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	MGDG 16:2_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1863.56542810985	1823.70234986945	2056.79185823755	1820.87958615893	1757.78244711264	1779.66850082054	1909.01470365318	2128.56424533873	1779.14881813796	1952.0162437524	1930.75426964035	2198.1783583293	2440.45891827185	1710.30598041596	1742.76692001448	2325.41769547325	2270.13265594129	2375.75326948821	null	1992.49456937588	null	1879.90199304876	2105.08714570301	null	0.120212826257027	null	0.0693544247232554	0.131296789168728	554	4.496	793.51117	null	0.625	TRUE	3.61	793.51074	MGDG	TRUE	TRUE	TRUE	null	FALSE	95.7	60.5	60.7	100	161.39	Hi16_neg_timsOFF_11_1_2442	PC-
+SML	69	null	inchikey:ICYUEMSNVJJVHR-AAXIOSLLNA-N	C43H70O10	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OC(COC1OC(CO)C(O)C(O)C1O)COC(=O)CCCCC\C=C/C\C=C/C\C=C/CC	null	MGDG 16:3_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	33352.3121522168	33799.8975921091	34102.8051724138	34768.7709963485	33346.4339622642	31566.1293561155	35684.1370319842	35058.8102590062	33139.3056761537	27475.7221261053	25437.900140647	32653.5299145299	29700.12014365	20945.8955248038	23378.9309627217	22351.0576131687	24913.7102267382	25920.7759242097	null	29866.4580430659	null	33868.7335776236	25864.1825085083	null	0.163926117333287	null	0.0360938141015646	0.141533721133481	551	4.309	791.49451	adduct linked to 570_[M-H]-	0.75	TRUE	3.36	791.49512	MGDG	TRUE	TRUE	TRUE	null	FALSE	95.2	83.3	69.1	100	2248.02	Hi20_neg_timsOFF_14_1_2436	PC-
+SML	70	null	inchikey:BROOMPUVDPTGEG-MAZCIEHSNA-N	C45H78O10	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COC1OC(CO)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	MGDG 18:2_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	245.056004308024	273.248331882797	279.780459770115	259.468440271257	229.933676386507	210.454484023554	210.152038805518	248.213448072218	198.250442193279	828.004805843906	686.821177416114	947.196419932269	1043.44302970944	789.635510237112	903.940644227289	1006.26748971193	870.217518110829	882.734012974977	null	561.82321854873	null	239.395258412585	884.251178684874	null	0.606512879546155	null	0.121470169673435	0.123802239486781	580	5.012	823.55566	null	0.333	TRUE	4.37	823.55768	MGDG	TRUE	TRUE	TRUE	null	FALSE	97.7	70.1	57.7	100	63.17	Hi24_neg_timsOFF_17_1_2437	PC-
+SML	71	null	inchikey:DRLQFBRXASRGDP-DYXXURTGNA-N	C45H76O10	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COC1OC(CO)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	MGDG 18:2_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	540.452970741339	604.830577313606	602.136206896552	468.331333681099	484.070897655803	420.908968047109	610.403440958011	613.390787142496	563.26949670365	1578.70203767782	1419.35955394816	2100.89872601193	2058.09348133638	1598.96908634782	1545.50868621064	1893.34156378601	1890.78154106689	2179.59015549377	null	1176.27997283439	null	545.310519904407	1807.24942576438	null	0.576742859900693	null	0.131508118756665	0.153636853525368	576	4.782	821.54175	null	0.375	TRUE	4.11	821.54205	MGDG	TRUE	TRUE	TRUE	null	FALSE	97.5	68.3	73.5	100	142.71	Hi20_neg_timsOFF_14_1_2443	PC-
+SML	72	null	inchikey:QUZHZFAQJATMCA-YTWBPVBXNA-N	C45H74O10	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COC1OC(CO)C(O)C(O)C1O)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	MGDG 18:3_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	7978.5675821217	7232.38187796151	7433.44243295019	7420.61337158755	7665.464360587	7403.70701805194	8015.45543428831	8376.75744537248	7502.88583373533	5393.22049211842	5469.05284307816	6722.53459119497	5700.93046033301	4253.06935340293	4288.93023887079	6350.48765432099	5566.80336814376	6163.88095973638	null	6607.67696210308	null	7669.91948407289	5545.43444013327	null	0.191261004202458	null	0.0488397260769141	0.15246561633087	575	4.582	819.52539	null	0.75	TRUE	3.86	819.52643	MGDG	TRUE	TRUE	TRUE	null	FALSE	97.2	70	70.6	100	577.02	Hi20_neg_timsOFF_14_1_2436	PC-
+SML	73	null	inchikey:WTJKGGKOPKCXLL-MRCUWXFGNA-N	C42H82NO8P	CCCCCCCCCCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	PC 16:0_18:1	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	488.212349667923	548.543467749734	532.191091954023	472.931837941228	388.265199161426	439.298194806448	670.561467333637	567.85522652493	536.892828429008	710.009034986544	635.788024914607	667.304144492824	853.412014365002	685.150117342397	564.962902642056	560.438271604938	503.810142064164	470.791473586654	null	572.02321053153	null	516.083518174262	627.962902888798	null	0.199130309494094	null	0.157956212400918	0.187648848270429	568	5.081	804.57507	ion correlated with 528	0.333	TRUE	4.43	804.57599	PC	TRUE	TRUE	TRUE	null	FALSE	97.7	57.4	71.3	100	51.3	Hi16_neg_timsOFF_11_1_2442	PC-
+SML	74	null	inchikey:JLPULHDHAOZNQI-AKMCNLDWNA-N	C42H80NO8P	CCCCCCCCCCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PC 16:0_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2599.68327050799	2999.59123875834	2900.18802681992	2625.04773082942	2954.84943777397	2869.74099816585	2871.54312566318	2900.88306757783	2741.47178002894	2130.02710495963	2115.74944745831	2984.94871794872	2715.71596474045	2070.00979202072	2286.66340933768	2343.75514403292	2333.85567786245	2656.92039954691	null	2616.70246300185	null	2829.22207512505	2404.18285087864	null	0.123107128716094	null	0.0500620506100225	0.130761692143264	564	4.847	802.56067	null	0.75	TRUE	4.18	802.56036	PC	TRUE	TRUE	TRUE	null	FALSE	97.6	33.3	85.2	100	203.43	Hi09_neg_timsOFF_8_1_2448	PC-
+SML	75	null	inchikey:JMAYDGBZRHQJAT-XSMZTDTHNA-N	C42H78NO8P	CCCCCCCCCCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PC 16:0_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2182.70813139472	2290.37365825355	2115.58630268199	2279.08981046774	2233.78549647418	2459.04826720726	2216.22169167804	2266.06378132118	2215.64013506995	3025.16743560169	3151.29716696805	3956.03838090631	3920.39743171183	2652.38739176175	2888.97131740861	3256.04320987654	3331.5192398156	3202.9077334981	null	2757.95814344984	null	2250.94636383873	3264.96992306094	null	0.218992220346329	null	0.0420308338755803	0.13273780617974	561	4.648	800.54462	null	0.75	TRUE	3.93	800.54474	PC	TRUE	TRUE	TRUE	null	FALSE	97.2	65.7	85.2	100	235.87	Hi20_neg_timsOFF_14_1_2436	PC-
+SML	76	null	inchikey:FORFDCPQKJHEBF-IUFKAHDJNA-N	C44H84NO8P	CCCCCCCCCCCCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PC 18:0_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	531.90450547478	611.994391258099	541.314367816092	414.965484263606	472.977606251191	539.417318273965	680.988858572078	773.211676368852	604.110789515999	641.856305267205	563.491058870806	631.464279954846	742.84851452824	581.52116209436	572.623416576185	522.617283950617	698.961896697714	652.787251570384	null	598.836453739168	null	574.54277753274	623.130129945595	null	0.153135645764857	null	0.187674489428233	0.112514344697796	589	5.204	830.59167	null	0.375	TRUE	4.69	830.59167	PC	TRUE	TRUE	TRUE	null	FALSE	98.5	62	81.5	100	55.34	Hi09_neg_timsOFF_8_1_2441	PC-
+SML	77	null	inchikey:SNKAWJBJQDLSFF-YEUCEMRANA-N	C44H84NO8P	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/CCCCCCCC	null	PC 18:1_18:1	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	443.570364387004	611.994391258099	541.314367816092	414.965484263606	472.977606251191	539.417318273965	680.988858572078	773.211676368852	604.110789515999	641.856305267205	613.461020695198	689.490727302048	742.84851452824	581.52116209436	570.708288092653	480.211934156379	698.961896697714	710.546390690969	null	600.675394235092	null	564.727872967432	636.622915502752	null	0.174409225433909	null	0.205250319529328	0.131232440888887	590	5.242	830.59186	null	0.167	TRUE	4.62	830.59167	PC	TRUE	TRUE	TRUE	null	FALSE	97.9	29.2	77.8	100	45.46	Hi01_neg_timsOFF_2_1_2446	PC-
+SML	78	null	inchikey:GDWULUGDXGHJIJ-RWLIYIGXNA-N	C44H82NO8P	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PC 18:1_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	503.409621252917	535.239241852819	497.725383141763	600.825856372805	540.545835715647	666.098658171638	618.424511141428	780.354509406901	589.646164978292	560.479911572472	725.096041792244	938.663118851798	1152.8548264229	762.229505543417	904.898208469055	810.286008230453	865.239157023238	909.978889918649	null	720.110858325469	null	592.474420226023	847.747296424914	null	0.254876977243505	null	0.151380418978896	0.193416009743513	587	4.938	828.57526	null	0.083	TRUE	4.36	828.57599	PC	TRUE	TRUE	TRUE	null	FALSE	98.2	58.8	80.9	100	57.89	Hi09_neg_timsOFF_8_1_2434	PC-
+SML	79	null	inchikey:GDWULUGDXGHJIJ-RWLIYIGXNA-N	C44H82NO8P	CCCCCCCC\C=C/CCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PC 18:1_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	695.275175013463	562.87109563872	478.465134099617	580.583637628239	647.444825614637	666.098658171638	618.424511141428	780.354509406901	509.665299887442	940.914552095348	941.986939923649	1100.79583938075	1152.8548264229	762.229505543417	904.898208469055	810.286008230453	865.239157023238	909.978889918649	null	773.798154089419	null	615.464760733565	932.131547445273	null	0.25252649723097	null	0.153173277066604	0.135042392433954	588	4.976	828.57709	null	0.5	TRUE	4.36	828.57599	PC	TRUE	TRUE	TRUE	null	FALSE	97.8	51.6	81.9	100	66.16	Hi16_neg_timsOFF_11_1_2449	PC-
+SML	80	null	inchikey:FVXDQWZBHIXIEJ-ZPPAUJSGNA-N	C44H80NO8P	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/CCCCC	null	PC 18:2_18:2	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2200.7548914019	1938.32337298134	2009.14808429119	2203.64154060163	2124.86954450162	2096.37185056473	2201.78376534789	2190.17118029191	2157.78163691912	1297.95347943099	1442.74974884469	2047.99225931301	1714.8859505931	1398.56267702517	1511.03637350706	1363.84773662551	1612.98899237934	1618.34569045412	null	1840.62270972635	null	2124.76065187793	1556.48476757478	null	0.183675038362	null	0.0447201637452351	0.146784091438871	582	4.695	826.55768	null	0.75	TRUE	4.11	826.56036	PC	TRUE	TRUE	TRUE	null	FALSE	98.1	58.5	82	100	140.1	Hi09_neg_timsOFF_8_1_2441	PC-
+SML	81	null	inchikey:HZGAVPNEGHQJID-OFWSBFIXNA-N	C44H78NO8P	CCCCC\C=C/C\C=C/CCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PC 18:2_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	2589.2351462933	2553.38797021565	2760.29779693487	2646.21005042601	2634.152468077	2981.09798243074	2889.99158708504	2917.8472960432	2681.91156134427	2019.15176855056	1922.24874422343	2874.0158039026	2699.59212101426	1940.68770737234	1979.28528773073	2336.87860082305	2505.11129927557	2547.94089177222	null	2526.61356019527	null	2739.34798431668	2313.87913607386	null	0.137576648531104	null	0.0567873607612839	0.156262281902285	581	4.495	824.54272	ion correlated with 535	0.75	TRUE	3.86	824.54474	PC	TRUE	TRUE	TRUE	null	FALSE	97.8	63	82.1	100	207.16	Hi09_neg_timsOFF_8_1_2434	PC-
+SML	82	null	inchikey:XXKFQTJOJZELMD-RSLAUBRINA-N	C44H76NO8P	CC\C=C/C\C=C/C\C=C/CCCCCCCC(=O)OCC(COP([O-])(=O)OCC[N+](C)(C)C)OC(=O)CCCCCCC\C=C/C\C=C/C\C=C/CC	null	PC 18:3_18:3	null	null	[M+HCOO]1-	Chain resolved	[, , MS-DIAL total score, ]	100	null	null	null	null	null	1014.41787829833	949.71704864133	964.026149425287	1133.56424969571	1080.08319039451	1180.99700743315	1034.71805366076	1046.42504007424	960.621241357132	1154.52758554402	1095.08639742817	1512.10095145944	1468.42148220699	1136.4927571417	1110.77452044879	1144.94444444444	1404.89349891805	1414.55401091546	null	1155.90919486042	null	1040.50776210894	1271.3106276119	null	0.152854756722614	null	0.0768753391022468	0.136186019803573	577	4.307	822.5304	ion correlated with 620; adduct linked to 600_[M-H]-	0.75	TRUE	3.6	822.52905	PC	TRUE	TRUE	TRUE	null	FALSE	97.3	60.2	73.4	100	90.61	Hi20_neg_timsOFF_14_1_2450	PC-
+
