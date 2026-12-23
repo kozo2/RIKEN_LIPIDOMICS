@@ -82,19 +82,22 @@ escape_html <- function(x) {
     gsub('"', "&quot;", gsub(">", "&gt;", x, fixed = TRUE), fixed = TRUE)
 }
 
-# One table row of the index: link, unit, number of lipids and of assays.
+# One table row of the index: link, unit, and the number of lipids, of assays and
+# of study variable groups.
 index_row <- function(path) {
     lines <- readLines(path, encoding = "UTF-8")
     unit <- sub("^MTD\ttitle\t.* \\((.*)\\)$", "\\1",
                 grep("^MTD\ttitle\t", lines, value = TRUE))
     name <- sub("\\.mzTab$", "", basename(path))
     sprintf(paste0("<tr><td><a href=\"%s\">%s</a></td><td>%s</td>",
-                   "<td class=\"n\">%d</td><td class=\"n\">%d</td></tr>"),
+                   "<td class=\"n\">%d</td><td class=\"n\">%d</td>",
+                   "<td class=\"n\">%d</td></tr>"),
             escape_html(utils::URLencode(paste0(name, ".html"),
                                          reserved = TRUE)),
             escape_html(sub("__.*$", "", name)), escape_html(unit),
             sum(startsWith(lines, "SML\t")),
-            sum(grepl("^MTD\tassay\\[[0-9]+\\]\t", lines)))
+            sum(grepl("^MTD\tassay\\[[0-9]+\\]\t", lines)),
+            sum(grepl("^MTD\tstudy_variable_group\\[[0-9]+\\]\t", lines)))
 }
 
 write_index <- function(files) {
@@ -125,7 +128,8 @@ write_index <- function(files) {
         "<input id=\"q\" type=\"search\" placeholder=\"e.g. liver\">",
         "<div class=\"wrap\"><table>",
         paste0("<thead><tr><th>Dataset</th><th>Unit</th><th class=\"n\">",
-               "Lipid entries</th><th class=\"n\">Assays</th></tr></thead>"),
+               "Lipid entries</th><th class=\"n\">Assays</th>",
+               "<th class=\"n\">Study variable groups</th></tr></thead>"),
         "<tbody>", rows, "</tbody>", "</table></div>",
         paste0("<p>Data: <a href=\"https://metabography.riken.jp/menta.cgi/",
                "lipidomics/download_data_set\">RIKEN LIPIDOMICS</a>, ",
